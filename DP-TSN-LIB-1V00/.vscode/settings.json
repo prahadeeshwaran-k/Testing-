@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "dp_tsn_jsonconfigloader.h": "c",
+        "tsn.h": "c",
+        "dp_tsn_lib.h": "c"
+    }
+}
