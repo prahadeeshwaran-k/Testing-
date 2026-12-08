@@ -1,0 +1,6427 @@
+=~=~=~=~=~=~=~=~=~=~=~= PuTTY log 2026.12.04 17:00:23 =~=~=~=~=~=~=~=~=~=~=~=
+
+root@am62pxx-evm:~/NEW#
+root@am62pxx-evm:~/NEW# ./dptsnapp
+[12690.489337] am65-cpsw-nuss 8000000.ethernet eth0: entered promiscuous mode
+[12690.496349] audit: type=1700 audit(1748723012.192:22): dev=eth0 prom=256 old_prom=0 auid=4294967295 uid=0 gid=0 ses=4294967295
+[12690.507782] audit: type=1300 audit(1748723012.192:22): arch=c00000b7 syscall=208 success=yes exit=0 a0=4 a1=107 a2=1 a3=ffffd97f5090 items=0 ppid=3129 pid=26573 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsnapp" exe="/root/NEW/dptsnapp" subj=kernel key=(null)
+[12690.536097] audit: type=1327 audit(1748723012.192:22): proctitle="./dptsnapp"
+TSN initialization succeeded
+Press Ctrl+C to exit or Ctrl+\ to reset and exit.
+
+====================================
+        DP TSN API TEST MENU
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 1
+Invalid option. Please select 0-24.
+
+====================================
+        DP TSN API TEST MENU
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 1
+
+--- Firmware Details ---
+  Name                     : TSN Agent SES Application
+  Part number              : SC0000519
+  Firmware version         : 006
+  Build number             : 453
+  App info version         : 1
+
+====================================
+        DP TSN API TEST MENU
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 2
+
+--- Port Statistics ---
+  Port                     : 0
+  Counter                  :      Receive     Transmit
+  Bytes                    :        36466          847
+  Unicast packets          :           10            9
+  Broadcast packets        :           49            0
+  Multicast packets        :          116            0
+  Error counters (sum)     :            0            0
+
+--- Port Statistics ---
+  Port                     : 1
+  Counter                  :      Receive     Transmit
+  Bytes                    :            0            0
+  Unicast packets          :            0            0
+  Broadcast packets        :            0            0
+  Multicast packets        :            0            0
+  Error counters (sum)     :            0            0
+
+--- Port Statistics ---
+  Port                     : 2
+  Counter                  :      Receive     Transmit
+  Bytes                    :            0            0
+  Unicast packets          :            0            0
+  Broadcast packets        :            0            0
+  Multicast packets        :            0            0
+  Error counters (sum)     :            0            0
+
+--- Port Statistics ---
+  Port                     : 3
+  Counter                  :      Receive     Transmit
+  Bytes                    :            0            0
+  Unicast packets          :            0            0
+  Broadcast packets        :            0            0
+  Multicast packets        :            0            0
+  Error counters (sum)     :            0            0
+
+--- Port Statistics ---
+  Port                     : 4
+  Counter                  :      Receive     Transmit
+  Bytes                    :            0            0
+  Unicast packets          :            0            0
+  Broadcast packets        :            0            0
+  Multicast packets        :            0            0
+  Error counters (sum)     :            0            0
+
+--- Port Statistics ---
+  Port                     : 5
+  Counter                  :      Receive     Transmit
+  Bytes                    :            0            0
+  Unicast packets          :            0            0
+  Broadcast packets        :            0            0
+  Multicast packets        :            0            0
+  Error counters (sum)     :            0            0
+
+====================================
+        DP TSN API TEST MENU
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: [12753.125876] am65-cpsw-nuss 8000000.ethernet eth0: Link is Down
+[12760.295374] am65-cpsw-nuss 8000000.ethernet eth0: Link is Up - 1Gbps/Full - flow control off
+
+Invalid option. Please select 0-24.
+
+====================================
+        DP TSN API TEST MENU
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option:
+Invalid option. Please select 0-24.
+
+====================================
+        DP TSN API TEST MENU
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option:
+Invalid option. Please select 0-24.
+
+====================================
+        DP TSN API TEST MENU
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 2
+
+--- Port Statistics ---
+  Port                     : 0
+  Counter                  :      Receive     Transmit
+  Bytes                    :        39208         1597
+  Unicast packets          :           16           15
+  Broadcast packets        :           53            0
+  Multicast packets        :          124            0
+  Error counters (sum)     :            0            0
+
+--- Port Statistics ---
+  Port                     : 1
+  Counter                  :      Receive     Transmit
+  Bytes                    :            0            0
+  Unicast packets          :            0            0
+  Broadcast packets        :            0            0
+  Multicast packets        :            0            0
+  Error counters (sum)     :            0            0
+
+--- Port Statistics ---
+  Port                     : 2
+  Counter                  :      Receive     Transmit
+  Bytes                    :            0            0
+  Unicast packets          :            0            0
+  Broadcast packets        :            0            0
+  Multicast packets        :            0            0
+  Error counters (sum)     :            0            0
+
+--- Port Statistics ---
+  Port                     : 3
+  Counter                  :      Receive     Transmit
+  Bytes                    :            0            0
+  Unicast packets          :            0            0
+  Broadcast packets        :            0            0
+  Multicast packets        :            0            0
+  Error counters (sum)     :            0            0
+
+--- Port Statistics ---
+  Port                     : 4
+  Counter                  :      Receive     Transmit
+  Bytes                    :            0            0
+  Unicast packets          :            0            0
+  Broadcast packets        :            0            0
+  Multicast packets        :            0            0
+  Error counters (sum)     :            0            0
+
+--- Port Statistics ---
+  Port                     : 5
+  Counter                  :      Receive     Transmit
+  Bytes                    :            0            0
+  Unicast packets          :            0            0
+  Broadcast packets        :            0            0
+  Multicast packets        :            0            0
+  Error counters (sum)     :            0            0
+
+====================================
+        DP TSN API TEST MENU
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option:
+Invalid option. Please select 0-24.
+
+====================================
+        DP TSN API TEST MENU
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 2
+
+--- Port Statistics ---
+  Port                     : 0
+  Counter                  :      Receive     Transmit
+  Bytes                    :        39592         2347
+  Unicast packets          :           22           21
+  Broadcast packets        :           53            0
+  Multicast packets        :          124            0
+  Error counters (sum)     :            0            0
+
+--- Port Statistics ---
+  Port                     : 1
+  Counter                  :      Receive     Transmit
+  Bytes                    :            0            0
+  Unicast packets          :            0            0
+  Broadcast packets        :            0            0
+  Multicast packets        :            0            0
+  Error counters (sum)     :            0            0
+
+--- Port Statistics ---
+  Port                     : 2
+  Counter                  :      Receive     Transmit
+  Bytes                    :            0            0
+  Unicast packets          :            0            0
+  Broadcast packets        :            0            0
+  Multicast packets        :            0            0
+  Error counters (sum)     :            0            0
+
+--- Port Statistics ---
+  Port                     : 3
+  Counter                  :      Receive     Transmit
+  Bytes                    :            0            0
+  Unicast packets          :            0            0
+  Broadcast packets        :            0            0
+  Multicast packets        :            0            0
+  Error counters (sum)     :            0            0
+
+--- Port Statistics ---
+  Port                     : 4
+  Counter                  :      Receive     Transmit
+  Bytes                    :            0            0
+  Unicast packets          :            0            0
+  Broadcast packets        :            0            0
+  Multicast packets        :            0            0
+  Error counters (sum)     :            0            0
+
+--- Port Statistics ---
+  Port                     : 5
+  Counter                  :      Receive     Transmit
+  Bytes                    :            0            0
+  Unicast packets          :            0            0
+  Broadcast packets        :            0            0
+  Multicast packets        :            0            0
+  Error counters (sum)     :            0            0
+
+====================================
+        DP TSN API TEST MENU
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 2
+
+--- Port Statistics ---
+  Port                     : 0
+  Counter                  :      Receive     Transmit
+  Bytes                    :        40625        68451
+  Unicast packets          :           28           33
+  Broadcast packets        :           54          561
+  Multicast packets        :          126           14
+  Error counters (sum)     :            0            0
+
+--- Port Statistics ---
+  Port                     : 1
+  Counter                  :      Receive     Transmit
+  Bytes                    :            0            0
+  Unicast packets          :            0            0
+  Broadcast packets        :            0            0
+  Multicast packets        :            0            0
+  Error counters (sum)     :            0            0
+
+--- Port Statistics ---
+  Port                     : 2
+  Counter                  :      Receive     Transmit
+  Bytes                    :            0            0
+  Unicast packets          :            0            0
+  Broadcast packets        :            0            0
+  Multicast packets        :            0            0
+  Error counters (sum)     :            0            0
+
+--- Port Statistics ---
+  Port                     : 3
+  Counter                  :      Receive     Transmit
+  Bytes                    :            0            0
+  Unicast packets          :            0            0
+  Broadcast packets        :            0            0
+  Multicast packets        :            0            0
+  Error counters (sum)     :            0            0
+
+--- Port Statistics ---
+  Port                     : 4
+  Counter                  :      Receive     Transmit
+  Bytes                    :            0            0
+  Unicast packets          :            0            0
+  Broadcast packets        :            0            0
+  Multicast packets        :            0            0
+  Error counters (sum)     :            0            0
+
+--- Port Statistics ---
+  Port                     : 5
+  Counter                  :      Receive     Transmit
+  Bytes                    :        65546            0
+  Unicast packets          :            9            0
+  Broadcast packets        :          561            0
+  Multicast packets        :           14            0
+  Error counters (sum)     :            0            0
+
+====================================
+        DP TSN API TEST MENU
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: [12802.277903] am65-cpsw-nuss 8000000.ethernet eth0: Link is Down
+[12808.423367] am65-cpsw-nuss 8000000.ethernet eth0: Link is Up - 1Gbps/Full - flow control rx/tx
+0
+[12930.151679] am65-cpsw-nuss 8000000.ethernet eth0: left promiscuous mode
+[12930.158411] audit: type=1700 audit(1748723251.852:23): dev=eth0 prom=0 old_prom=256 auid=4294967295 uid=0 gid=0 ses=4294967295
+[12930.220286] audit: type=1300 audit(1748723251.852:23): arch=c00000b7 syscall=57 success=yes exit=0 a0=4 a1=0 a2=ffff7f9d6828 a3=30383010 items=0 ppid=3129 pid=26573 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsnapp" exe="/root/NEW/dptsnapp" subj=kernel key=(null)
+root@am62pxx-evm:~/NEW# [12930.249136] audit: type=1327 audit(1748723251.852:23): proctitle="./dptsnapp"
+
+root@am62pxx-evm:~/NEW#
+root@am62pxx-evm:~/NEW#
+root@am62pxx-evm:~/NEW#
+root@am62pxx-evm:~/NEW# ./dptsnapp
+[12934.961387] am65-cpsw-nuss 8000000.ethernet eth0: entered promiscuous mode
+[12934.968381] audit: type=1700 audit(1748723256.664:24): dev=eth0 prom=256 old_prom=0 auid=4294967295 uid=0 gid=0 ses=4294967295
+[12934.979939] audit: type=1300 audit(1748723256.664:24): arch=c00000b7 syscall=208 success=yes exit=0 a0=4 a1=107 a2=1 a3=ffffe64de870 items=0 ppid=3129 pid=27069 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsnapp" exe="/root/NEW/dptsnapp" subj=kernel key=(null)
+[12935.008363] audit: type=1327 audit(1748723256.664:24): proctitle="./dptsnapp"
+[12939.027131] am65-cpsw-nuss 8000000.ethernet eth0: left promiscuous mode
+[12939.033856] audit: type=1700 audit(1748723260.728:25): dev=eth0 prom=0 old_prom=256 auid=4294967295 uid=0 gid=0 ses=4294967295
+[12939.096271] audit: type=1300 audit(1748723260.728:25): arch=c00000b7 syscall=57 success=yes exit=0 a0=4 a1=0 a2=ffff9149d828 a3=2a4f7010 items=0 ppid=3129 pid=27069 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsnapp" exe="/root/NEW/dptsnapp" subj=kernel key=(null)
+[12939.125052] audit: type=1327 audit(1748723260.728:25): proctitle="./dptsnapp"
+TSN initialization failed (-1)
+root@am62pxx-evm:~/NEW# [12944.613448] am65-cpsw-nuss 8000000.ethernet eth0: Link is Down
+[12948.711353] am65-cpsw-nuss 8000000.ethernet eth0: Link is Up - 1Gbps/Full - flow control off
+
+root@am62pxx-evm:~/NEW#
+root@am62pxx-evm:~/NEW# ./dptsnapp
+[12950.145550] am65-cpsw-nuss 8000000.ethernet eth0: entered promiscuous mode
+[12950.152554] audit: type=1700 audit(1748723271.848:26): dev=eth0 prom=256 old_prom=0 auid=4294967295 uid=0 gid=0 ses=4294967295
+[12950.163989] audit: type=1300 audit(1748723271.848:26): arch=c00000b7 syscall=208 success=yes exit=0 a0=4 a1=107 a2=1 a3=ffffc51b6c70 items=0 ppid=3129 pid=27102 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsnapp" exe="/root/NEW/dptsnapp" subj=kernel key=(null)
+[12950.192301] audit: type=1327 audit(1748723271.848:26): proctitle="./dptsnapp"
+[12950.280592] am65-cpsw-nuss 8000000.ethernet eth0: left promiscuous mode
+[12950.287314] audit: type=1700 audit(1748723271.984:27): dev=eth0 prom=0 old_prom=256 auid=4294967295 uid=0 gid=0 ses=4294967295
+[12950.360260] audit: type=1300 audit(1748723271.984:27): arch=c00000b7 syscall=57 success=yes exit=0 a0=4 a1=0 a2=ffffba9ff828 a3=44d4010 items=0 ppid=3129 pid=27102 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsnapp" exe="/root/NEW/dptsnapp" subj=kernel key=(null)
+TSN initialization failed (-2)
+[12950.388865] audit: type=1327 audit(1748723271.984:27): proctitle="./dptsnapp"
+root@am62pxx-evm:~/NEW# ./dptsnapp
+[12955.172881] am65-cpsw-nuss 8000000.ethernet eth0: entered promiscuous mode
+[12955.179889] audit: type=1700 audit(1748723276.876:28): dev=eth0 prom=256 old_prom=0 auid=4294967295 uid=0 gid=0 ses=4294967295
+[12955.191336] audit: type=1300 audit(1748723276.876:28): arch=c00000b7 syscall=208 success=yes exit=0 a0=4 a1=107 a2=1 a3=ffffebeaedf0 items=0 ppid=3129 pid=27115 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsnapp" exe="/root/NEW/dptsnapp" subj=kernel key=(null)
+[12955.219651] audit: type=1327 audit(1748723276.876:28): proctitle="./dptsnapp"
+[12955.308565] am65-cpsw-nuss 8000000.ethernet eth0: left promiscuous mode
+[12955.315265] audit: type=1700 audit(1748723277.012:29): dev=eth0 prom=0 old_prom=256 auid=4294967295 uid=0 gid=0 ses=4294967295
+[12955.380276] audit: type=1300 audit(1748723277.012:29): arch=c00000b7 syscall=57 success=yes exit=0 a0=4 a1=0 a2=ffff9cdbf828 a3=1077b010 items=0 ppid=3129 pid=27115 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsnapp" exe="/root/NEW/dptsnapp" subj=kernel key=(null)
+TSN initialization failed (-2)[12955.408950] audit: type=1327 audit(1748723277.012:29): proctitle="./dptsnapp"
+
+root@am62pxx-evm:~/NEW# ./dptsnapp
+[12957.753204] am65-cpsw-nuss 8000000.ethernet eth0: entered promiscuous mode
+[12957.760241] audit: type=1700 audit(1748723279.456:30): dev=eth0 prom=256 old_prom=0 auid=4294967295 uid=0 gid=0 ses=4294967295
+[12957.771700] audit: type=1300 audit(1748723279.456:30): arch=c00000b7 syscall=208 success=yes exit=0 a0=4 a1=107 a2=1 a3=ffffcff2a500 items=0 ppid=3129 pid=27124 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsnapp" exe="/root/NEW/dptsnapp" subj=kernel key=(null)
+[12957.800029] audit: type=1327 audit(1748723279.456:30): proctitle="./dptsnapp"
+[12957.904590] am65-cpsw-nuss 8000000.ethernet eth0: left promiscuous mode
+[12957.911306] audit: type=1700 audit(1748723279.608:31): dev=eth0 prom=0 old_prom=256 auid=4294967295 uid=0 gid=0 ses=4294967295
+TSN initialization failed (-2)
+root@am62pxx-evm:~/NEW#
+root@am62pxx-evm:~/NEW#
+root@am62pxx-evm:~/NEW#
+root@am62pxx-evm:~/NEW#
+root@am62pxx-evm:~/NEW#
+root@am62pxx-evm:~/NEW#
+root@am62pxx-evm:~/NEW#
+root@am62pxx-evm:~/NEW#
+root@am62pxx-evm:~/NEW#
+root@am62pxx-evm:~/NEW#
+root@am62pxx-evm:~/NEW# ./dptsnapp
+[12970.233347] am65-cpsw-nuss 8000000.ethernet eth0: entered promiscuous mode
+[12970.240359] kauditd_printk_skb: 2 callbacks suppressed
+[12970.240368] audit: type=1700 audit(1748723291.936:32): dev=eth0 prom=256 old_prom=0 auid=4294967295 uid=0 gid=0 ses=4294967295
+[12970.256957] audit: type=1300 audit(1748723291.936:32): arch=c00000b7 syscall=208 success=yes exit=0 a0=4 a1=107 a2=1 a3=ffffca665c30 items=0 ppid=3129 pid=27151 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsnapp" exe="/root/NEW/dptsnapp" subj=kernel key=(null)
+[12970.285292] audit: type=1327 audit(1748723291.936:32): proctitle="./dptsnapp"
+[12970.368652] am65-cpsw-nuss 8000000.ethernet eth0: left promiscuous mode
+[12970.375366] audit: type=1700 audit(1748723292.072:33): dev=eth0 prom=0 old_prom=256 auid=4294967295 uid=0 gid=0 ses=4294967295
+[12970.424260] audit: type=1300 audit(1748723292.072:33): arch=c00000b7 syscall=57 success=yes exit=0 a0=4 a1=0 a2=ffff9e0b7828 a3=1ec3b010 items=0 ppid=3129 pid=27151 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsnapp" exe="/root/NEW/dptsnapp" subj=kernel key=(null)
+TSN initialization failed (-2)
+[12970.452950] audit: type=1327 audit(1748723292.072:33): proctitle="./dptsnapp"
+root@am62pxx-evm:~/NEW# ./dptsnapp
+[12975.244992] am65-cpsw-nuss 8000000.ethernet eth0: entered promiscuous mode
+[12975.251998] audit: type=1700 audit(1748723296.948:34): dev=eth0 prom=256 old_prom=0 auid=4294967295 uid=0 gid=0 ses=4294967295
+[12975.263428] audit: type=1300 audit(1748723296.948:34): arch=c00000b7 syscall=208 success=yes exit=0 a0=4 a1=107 a2=1 a3=ffffd7ee8fa0 items=0 ppid=3129 pid=27164 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsnapp" exe="/root/NEW/dptsnapp" subj=kernel key=(null)
+[12975.291738] audit: type=1327 audit(1748723296.948:34): proctitle="./dptsnapp"
+[12975.396640] am65-cpsw-nuss 8000000.ethernet eth0: left promiscuous mode
+[12975.403357] audit: type=1700 audit(1748723297.100:35): dev=eth0 prom=0 old_prom=256 auid=4294967295 uid=0 gid=0 ses=4294967295
+[12975.468262] audit: type=1300 audit(1748723297.100:35): arch=c00000b7 syscall=57 success=yes exit=0 a0=4 a1=0 a2=ffffbb530828 a3=403c9010 items=0 ppid=3129 pid=27164 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsnapp" exe="/root/NEW/dptsnapp" subj=kernel key=(null)
+TSN initialization failed (-2)[12975.496927] audit: type=1327 audit(1748723297.100:35): proctitle="./dptsnapp"
+
+root@am62pxx-evm:~/NEW# ./dptsnapp
+[13005.305255] am65-cpsw-nuss 8000000.ethernet eth0: entered promiscuous mode
+[13005.312267] audit: type=1700 audit(1748723327.008:36): dev=eth0 prom=256 old_prom=0 auid=4294967295 uid=0 gid=0 ses=4294967295
+[13005.323701] audit: type=1300 audit(1748723327.008:36): arch=c00000b7 syscall=208 success=yes exit=0 a0=4 a1=107 a2=1 a3=ffffec93a6b0 items=0 ppid=3129 pid=27228 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsnapp" exe="/root/NEW/dptsnapp" subj=kernel key=(null)
+[13005.352013] audit: type=1327 audit(1748723327.008:36): proctitle="./dptsnapp"
+[13005.440589] am65-cpsw-nuss 8000000.ethernet eth0: left promiscuous mode
+[13005.447291] audit: type=1700 audit(1748723327.144:37): dev=eth0 prom=0 old_prom=256 auid=4294967295 uid=0 gid=0 ses=4294967295
+[13005.512264] audit: type=1300 audit(1748723327.144:37): arch=c00000b7 syscall=57 success=yes exit=0 a0=4 a1=0 a2=ffff9ae97828 a3=3e760010 items=0 ppid=3129 pid=27228 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsnapp" exe="/root/NEW/dptsnapp" subj=kernel key=(null)
+TSN initialization failed (-2)
+[13005.540930] audit: type=1327 audit(1748723327.144:37): proctitle="./dptsnapp"
+root@am62pxx-evm:~/NEW#
+root@am62pxx-evm:~/NEW#
+root@am62pxx-evm:~/NEW#
+root@am62pxx-evm:~/NEW# ./dptsnapp
+[13008.609154] am65-cpsw-nuss 8000000.ethernet eth0: entered promiscuous mode
+[13008.616152] audit: type=1700 audit(1748723330.312:38): dev=eth0 prom=256 old_prom=0 auid=4294967295 uid=0 gid=0 ses=4294967295
+[13008.627586] audit: type=1300 audit(1748723330.312:38): arch=c00000b7 syscall=208 success=yes exit=0 a0=4 a1=107 a2=1 a3=ffffc50eed10 items=0 ppid=3129 pid=27237 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsnapp" exe="/root/NEW/dptsnapp" subj=kernel key=(null)
+[13008.655899] audit: type=1327 audit(1748723330.312:38): proctitle="./dptsnapp"
+[13008.760606] am65-cpsw-nuss 8000000.ethernet eth0: left promiscuous mode
+[13008.767312] audit: type=1700 audit(1748723330.464:39): dev=eth0 prom=0 old_prom=256 auid=4294967295 uid=0 gid=0 ses=4294967295
+TSN initialization failed (-2)
+root@am62pxx-evm:~/NEW# ./dptsnapp
+[13014.537286] am65-cpsw-nuss 8000000.ethernet eth0: entered promiscuous mode
+[13014.544298] kauditd_printk_skb: 2 callbacks suppressed
+[13014.544307] audit: type=1700 audit(1748723336.240:40): dev=eth0 prom=256 old_prom=0 auid=4294967295 uid=0 gid=0 ses=4294967295
+[13014.560895] audit: type=1300 audit(1748723336.240:40): arch=c00000b7 syscall=208 success=yes exit=0 a0=4 a1=107 a2=1 a3=fffff7bc96e0 items=0 ppid=3129 pid=27252 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsnapp" exe="/root/NEW/dptsnapp" subj=kernel key=(null)
+[13014.589196] audit: type=1327 audit(1748723336.240:40): proctitle="./dptsnapp"
+[13014.692687] am65-cpsw-nuss 8000000.ethernet eth0: left promiscuous mode
+[13014.699407] audit: type=1700 audit(1748723336.396:41): dev=eth0 prom=0 old_prom=256 auid=4294967295 uid=0 gid=0 ses=4294967295
+[13014.764263] audit: type=1300 audit(1748723336.396:41): arch=c00000b7 syscall=57 success=yes exit=0 a0=4 a1=0 a2=ffffbad1f828 a3=cfc3010 items=0 ppid=3129 pid=27252 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsnapp" exe="/root/NEW/dptsnapp" subj=kernel key=(null)
+TSN initialization failed (-2)[13014.792849] audit: type=1327 audit(1748723336.396:41): proctitle="./dptsnapp"
+
+root@am62pxx-evm:~/NEW# ./dptsnapp
+[13019.433238] am65-cpsw-nuss 8000000.ethernet eth0: entered promiscuous mode
+[13019.440342] audit: type=1700 audit(1748723341.136:42): dev=eth0 prom=256 old_prom=0 auid=4294967295 uid=0 gid=0 ses=4294967295
+[13019.451797] audit: type=1300 audit(1748723341.136:42): arch=c00000b7 syscall=208 success=yes exit=0 a0=4 a1=107 a2=1 a3=ffffc61e93a0 items=0 ppid=3129 pid=27265 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsnapp" exe="/root/NEW/dptsnapp" subj=kernel key=(null)
+[13019.480115] audit: type=1327 audit(1748723341.136:42): proctitle="./dptsnapp"
+[13019.552562] am65-cpsw-nuss 8000000.ethernet eth0: left promiscuous mode
+[13019.559266] audit: type=1700 audit(1748723341.256:43): dev=eth0 prom=0 old_prom=256 auid=4294967295 uid=0 gid=0 ses=4294967295
+[13019.628283] audit: type=1300 audit(1748723341.256:43): arch=c00000b7 syscall=57 success=yes exit=0 a0=4 a1=0 a2=ffff941a4828 a3=249b9010 items=0 ppid=3129 pid=27265 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsnapp" exe="/root/NEW/dptsnapp" subj=kernel key=(null)
+TSN initialization failed (-2)
+[13019.656959] audit: type=1327 audit(1748723341.256:43): proctitle="./dptsnapp"
+root@am62pxx-evm:~/NEW# ./dptsnapp
+[13020.601416] am65-cpsw-nuss 8000000.ethernet eth0: entered promiscuous mode
+[13020.608522] audit: type=1700 audit(1748723342.304:44): dev=eth0 prom=256 old_prom=0 auid=4294967295 uid=0 gid=0 ses=4294967295
+[13020.619975] audit: type=1300 audit(1748723342.304:44): arch=c00000b7 syscall=208 success=yes exit=0 a0=4 a1=107 a2=1 a3=ffffc01345b0 items=0 ppid=3129 pid=27270 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsnapp" exe="/root/NEW/dptsnapp" subj=kernel key=(null)
+[13020.648363] audit: type=1327 audit(1748723342.304:44): proctitle="./dptsnapp"
+[13020.736608] am65-cpsw-nuss 8000000.ethernet eth0: left promiscuous mode
+[13020.743325] audit: type=1700 audit(1748723342.440:45): dev=eth0 prom=0 old_prom=256 auid=4294967295 uid=0 gid=0 ses=4294967295
+[13020.796266] audit: type=1300 audit(1748723342.440:45): arch=c00000b7 syscall=57 success=yes exit=0 a0=4 a1=0 a2=ffffab28f828 a3=10cb8010 items=0 ppid=3129 pid=27270 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsnapp" exe="/root/NEW/dptsnapp" subj=kernel key=(null)
+TSN initialization failed (-2)
+[13020.824976] audit: type=1327 audit(1748723342.440:45): proctitle="./dptsnapp"
+root@am62pxx-evm:~/NEW# ./dptsnapp
+[13021.481165] am65-cpsw-nuss 8000000.ethernet eth0: entered promiscuous mode
+[13021.488291] audit: type=1700 audit(1748723343.184:46): dev=eth0 prom=256 old_prom=0 auid=4294967295 uid=0 gid=0 ses=4294967295
+[13021.600565] am65-cpsw-nuss 8000000.ethernet eth0: left promiscuous mode
+TSN initialization failed (-2)
+root@am62pxx-evm:~/NEW# ./dptsnapp
+[13022.257114] am65-cpsw-nuss 8000000.ethernet eth0: entered promiscuous mode
+[13022.376613] am65-cpsw-nuss 8000000.ethernet eth0: left promiscuous mode
+TSN initialization failed (-2)
+root@am62pxx-evm:~/NEW# ./dptsnapp
+[13023.217203] am65-cpsw-nuss 8000000.ethernet eth0: entered promiscuous mode
+[13023.320566] am65-cpsw-nuss 8000000.ethernet eth0: left promiscuous mode
+TSN initialization failed (-2)
+root@am62pxx-evm:~/NEW#
+root@am62pxx-evm:~/NEW#
+root@am62pxx-evm:~/NEW#
+root@am62pxx-evm:~/NEW#
+root@am62pxx-evm:~/NEW# ./dptsnapp
+[13026.169278] am65-cpsw-nuss 8000000.ethernet eth0: entered promiscuous mode
+[13026.176284] kauditd_printk_skb: 17 callbacks suppressed
+[13026.176291] audit: type=1700 audit(1748723347.872:52): dev=eth0 prom=256 old_prom=0 auid=4294967295 uid=0 gid=0 ses=4294967295
+[13026.192967] audit: type=1300 audit(1748723347.872:52): arch=c00000b7 syscall=208 success=yes exit=0 a0=4 a1=107 a2=1 a3=ffffd1eb4940 items=0 ppid=3129 pid=27294 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsnapp" exe="/root/NEW/dptsnapp" subj=kernel key=(null)
+[13026.221374] audit: type=1327 audit(1748723347.872:52): proctitle="./dptsnapp"
+[13026.304592] am65-cpsw-nuss 8000000.ethernet eth0: left promiscuous mode
+[13026.311294] audit: type=1700 audit(1748723348.008:53): dev=eth0 prom=0 old_prom=256 auid=4294967295 uid=0 gid=0 ses=4294967295
+[13026.348267] audit: type=1300 audit(1748723348.008:53): arch=c00000b7 syscall=57 success=yes exit=0 a0=4 a1=0 a2=ffff9e635828 a3=9ebf010 items=0 ppid=3129 pid=27294 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsnapp" exe="/root/NEW/dptsnapp" subj=kernel key=(null)
+TSN initialization failed (-2)
+[13026.376841] audit: type=1327 audit(1748723348.008:53): proctitle="./dptsnapp"
+root@am62pxx-evm:~/NEW# cd ..
+root@am62pxx-evm:~# ls
+NEW  QA  TSN
+root@am62pxx-evm:~# cd TSN/
+root@am62pxx-evm:~/TSN# LS
+-sh: LS: command not found
+root@am62pxx-evm:~/TSN# ls
+TRY  V6       config3.json      log_100.txt  ping_vlan.sh
+V5   Vlan.sh  config3.json_bkp  log_200.txt
+root@am62pxx-evm:~/TSN# cd V6/
+root@am62pxx-evm:~/TSN/V6# ls
+0V2          config_json_bkp  libtsn.so    ses-app_v5.bin
+config.json  dptsn_app_v6_v1  message_log  ses-app_v6.bin
+root@am62pxx-evm:~/TSN/V6# ./dptsn_app_v6_v1
+./dptsn_app_v6_v1: symbol lookup error: ./dptsn_app_v6_v1: undefined symbol: DP_TSN_PPS_Timer_eventCb
+root@am62pxx-evm:~/TSN/V6# cd 0V2/
+root@am62pxx-evm:~/TSN/V6/0V2# ls
+FP_reciever_config.sh  TAS_recievr_cfg.sh  gPTP_slave.cfg  plget
+FP_reciver_run.sh      config.json         libtsn.so       ptp_log.txt
+FRER                   dptsn_app_v6_lad    message_log
+root@am62pxx-evm:~/TSN/V6/0V2# /dev/
+-sh: /dev/: Is a directory
+root@am62pxx-evm:~/TSN/V6/0V2# ls
+FP_reciever_config.sh  TAS_recievr_cfg.sh  gPTP_slave.cfg  plget
+FP_reciver_run.sh      config.json         libtsn.so       ptp_log.txt
+FRER                   dptsn_app_v6_lad    message_log
+root@am62pxx-evm:~/TSN/V6/0V2# ./dptsn_app_v6_lad
+./dptsn_app_v6_lad: symbol lookup error: ./dptsn_app_v6_lad: undefined symbol: DP_TSN_PPS_Timer_eventCb
+root@am62pxx-evm:~/TSN/V6/0V2# export LD_LIBRARY_PATH=$PWD
+root@am62pxx-evm:~/TSN/V6/0V2# ./dptsn_app_v6_lad
+Number of uni/multiCast ports : 4
+Number of preemption ports configured : 2
+Number of Schduled ports for GCL : 2
+
+Config ETH Interface
+[13099.714907] am65-cpsw-nuss 8000000.ethernet eth0: entered promiscuous mode
+[13099.724653] audit: type=1700 audit(1748723421.416:54): dev=eth0 prom=256 old_prom=0 auid=4294967295 uid=0 gid=0 ses=4294967295
+[13099.736099] audit: type=1300 audit(1748723421.416:54): arch=c00000b7 syscall=208 success=yes exit=0 a0=4 a1=107 a2=1 a3=ffffc810e070 items=0 ppid=3129 pid=27457 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsn_app_v6_la" exe="/root/TSN/V6/0V2/dptsn_app_v6_lad" subj=kernel key=(null)
+[13099.766320] audit: type=1327 audit(1748723421.416:54): proctitle="./dptsn_app_v6_lad"
+[13103.777630] am65-cpsw-nuss 8000000.ethernet eth0: left promiscuous mode
+[13103.784363] audit: type=1700 audit(1748723425.480:55): dev=eth0 prom=0 old_prom=256 auid=4294967295 uid=0 gid=0 ses=4294967295
+[13103.832260] audit: type=1300 audit(1748723425.480:55): arch=c00000b7 syscall=57 success=yes exit=0 a0=4 a1=0 a2=ffffbe4f5128 a3=b475010 items=0 ppid=3129 pid=27457 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsn_app_v6_la" exe="/root/TSN/V6/0V2/dptsn_app_v6_lad" subj=kernel key=(null)
+[13103.862763] audit: type=1327 audit(1748723425.480:55): proctitle="./dptsn_app_v6_lad"
+TSN Initialization Failed
+Setup Finish
+Press 'Ctrl + C' to Exit.
+Press 'Ctrl + \' to Restart.
+
+--- SWITCH STATUS ---
+---------------------FIRMWARE DETAILS----------------------
+appInfoVersion   :: 0
+buildNumber      :: 0
+name             ::
+part Number      ::
+Version          ::
+-----------------------------------------------------------
+
+Error getting Unicast miss return for port 6 (rv=-604)
+
+======================
+   TSN EXAMPLE MENU
+======================
+ 1.  TO LOAD or FLASH FIRMWARE
+ 2.  CONFIG VLAN
+ 3.  CONFIG FRER
+ 4.  CONFIG PTP
+ 5.  CONFIG PREEMPTION
+ 6.  CONFIG TAS/schedule traffic
+ 7.  STATUS VLAN
+ 8.  STATUS FRER
+ 9.  STATUS PTP
+ 10. STATUS PREEMPTION
+ 11. STATUS TAS
+ 12. STATUS SWITCH & PORTS
+ 99. EXIT
+----------------------
+Enter the choice : ^\
+SWITCH FAILED TO RESET !!
+
+Invalid input. Please enter a number.
+root@am62pxx-evm:~/TSN/V6/0V2#
+root@am62pxx-evm:~/TSN/V6/0V2# ./dptsn_app_v6_lad
+Number of uni/multiCast ports : 4
+Number of preemption ports configured : 2
+Number of Schduled [13117.840808] am65-cpsw-nuss 8000000.ethernet eth0: entered promiscuous mode
+ports for GCL : 2
+
+Config ETH Interface
+[13117.848178] audit: type=1700 audit(1748723439.544:56): dev=eth0 prom=256 old_prom=0 auid=4294967295 uid=0 gid=0 ses=4294967295
+[13117.863220] audit: type=1300 audit(1748723439.544:56): arch=c00000b7 syscall=208 success=yes exit=0 a0=4 a1=107 a2=1 a3=ffffd70f34c0 items=0 ppid=3129 pid=27496 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsn_app_v6_la" exe="/root/TSN/V6/0V2/dptsn_app_v6_lad" subj=kernel key=(null)
+[13117.893435] audit: type=1327 audit(1748723439.544:56): proctitle="./dptsn_app_v6_lad"
+[13121.919251] am65-cpsw-nuss 8000000.ethernet eth0: left promiscuous mode
+[13121.926034] audit: type=1700 audit(1748723443.624:57): dev=eth0 prom=0 old_prom=256 auid=4294967295 uid=0 gid=0 ses=4294967295
+[13121.992269] audit: type=1300 audit(1748723443.624:57): arch=c00000b7 syscall=57 success=yes exit=0 a0=4 a1=0 a2=ffffa8221128 a3=de86010 items=0 ppid=3129 pid=27496 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsn_app_v6_la" exe="/root/TSN/V6/0V2/dptsn_app_v6_lad" subj=kernel key=(null)
+[13122.022761] audit: type=1327 audit(1748723443.624:57): proctitle="./dptsn_app_v6_lad"
+TSN Initialization Failed
+Setup Finish
+Press 'Ctrl + C' to Exit.
+Press 'Ctrl + \' to Restart.
+
+--- SWITCH STATUS ---
+---------------------FIRMWARE DETAILS----------------------
+appInfoVersion   :: 0
+buildNumber      :: 0
+name             ::
+part Number      ::
+Version          ::
+-----------------------------------------------------------
+
+Error getting Unicast miss return for port 6 (rv=-604)
+
+======================
+   TSN EXAMPLE MENU
+======================
+ 1.  TO LOAD or FLASH FIRMWARE
+ 2.  CONFIG VLAN
+ 3.  CONFIG FRER
+ 4.  CONFIG PTP
+ 5.  CONFIG PREEMPTION
+ 6.  CONFIG TAS/schedule traffic
+ 7.  STATUS VLAN
+ 8.  STATUS FRER
+ 9.  STATUS PTP
+ 10. STATUS PREEMPTION
+ 11. STATUS TAS
+ 12. STATUS SWITCH & PORTS
+ 99. EXIT
+----------------------
+Enter the choice : [13129.957893] am65-cpsw-nuss 8000000.ethernet eth0: Link is Down
+[13133.031378] am65-cpsw-nuss 8000000.ethernet eth0: Link is Up - 1Gbps/Full - flow control off
+
+
+
+1
+
+--- FIRMWARE UPLOAD ---
+Enter firmware file path:
+
+ERROR: No firmware file path provided.
+
+======================
+   TSN EXAMPLE MENU
+======================
+ 1.  TO LOAD or FLASH FIRMWARE
+ 2.  CONFIG VLAN
+ 3.  CONFIG FRER
+ 4.  CONFIG PTP
+ 5.  CONFIG PREEMPTION
+ 6.  CONFIG TAS/schedule traffic
+ 7.  STATUS VLAN
+ 8.  STATUS FRER
+ 9.  STATUS PTP
+ 10. STATUS PREEMPTION
+ 11. STATUS TAS
+ 12. STATUS SWITCH & PORTS
+ 99. EXIT
+----------------------
+Enter the choice : 99
+Exiting application...
+root@am62pxx-evm:~/TSN/V6/0V2# ./dptsn_app_v6_lad
+Number of uni/multiCast ports : 4
+Number of preemption ports configured : 2
+Number of Schduled [13148.520702] am65-cpsw-nuss 8000000.ethernet eth0: entered promiscuous mode
+ports for GCL : 2
+
+Config ETH Interface
+[13148.528008] audit: type=1700 audit(1748723470.224:58): dev=eth0 prom=256 old_prom=0 auid=4294967295 uid=0 gid=0 ses=4294967295
+[13148.543056] audit: type=1300 audit(1748723470.224:58): arch=c00000b7 syscall=208 success=yes exit=0 a0=4 a1=107 a2=1 a3=ffffe13c75e0 items=0 ppid=3129 pid=27559 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsn_app_v6_la" exe="/root/TSN/V6/0V2/dptsn_app_v6_lad" subj=kernel key=(null)
+[13148.573275] audit: type=1327 audit(1748723470.224:58): proctitle="./dptsn_app_v6_lad"
+[13152.599185] am65-cpsw-nuss 8000000.ethernet eth0: left promiscuous mode
+[13152.605910] audit: type=1700 audit(1748723474.304:59): dev=eth0 prom=0 old_prom=256 auid=4294967295 uid=0 gid=0 ses=4294967295
+[13152.660265] audit: type=1300 audit(1748723474.304:59): arch=c00000b7 syscall=57 success=yes exit=0 a0=4 a1=0 a2=ffff925ac128 a3=199cc010 items=0 ppid=3129 pid=27559 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsn_app_v6_la" exe="/root/TSN/V6/0V2/dptsn_app_v6_lad" subj=kernel key=(null)
+[13152.690862] audit: type=1327 audit(1748723474.304:59): proctitle="./dptsn_app_v6_lad"
+TSN Initialization Failed
+Setup Finish
+Press 'Ctrl + C' to Exit.
+Press 'Ctrl + \' to Restart.
+
+--- SWITCH STATUS ---
+---------------------FIRMWARE DETAILS----------------------
+appInfoVersion   :: 0
+buildNumber      :: 0
+name             ::
+part Number      ::
+Version          ::
+-----------------------------------------------------------
+
+Error getting Unicast miss return for port 6 (rv=-604)
+
+======================
+   TSN EXAMPLE MENU
+======================
+ 1.  TO LOAD or FLASH FIRMWARE
+ 2.  CONFIG VLAN
+ 3.  CONFIG FRER
+ 4.  CONFIG PTP
+ 5.  CONFIG PREEMPTION
+ 6.  CONFIG TAS/schedule traffic
+ 7.  STATUS VLAN
+ 8.  STATUS FRER
+ 9.  STATUS PTP
+ 10. STATUS PREEMPTION
+ 11. STATUS TAS
+ 12. STATUS SWITCH & PORTS
+ 99. EXIT
+----------------------
+Enter the choice : 99
+Exiting application...
+root@am62pxx-evm:~/TSN/V6/0V2#
+root@am62pxx-evm:~/TSN/V6/0V2#
+root@am62pxx-evm:~/TSN/V6/0V2#
+root@am62pxx-evm:~/TSN/V6/0V2#
+root@am62pxx-evm:~/TSN/V6/0V2#
+root@am62pxx-evm:~/TSN/V6/0V2#
+root@am62pxx-evm:~/TSN/V6/0V2#
+root@am62pxx-evm:~/TSN/V6/0V2# cd
+root@am62pxx-evm:~# cd NEW/
+root@am62pxx-evm:~/NEW# ls
+config.json  dptsnapp  libtsn.so  message_log
+root@am62pxx-evm:~/NEW# ./dptsnapp
+./dptsnapp: symbol lookup error: ./dptsnapp: undefined symbol: DP_TSN_LoadJsonSchedGatePorts
+root@am62pxx-evm:~/NEW#
+root@am62pxx-evm:~/NEW# ./dptsnapp
+./dptsnapp: symbol lookup error: ./dptsnapp: undefined symbol: DP_TSN_LoadJsonSchedGatePorts
+root@am62pxx-evm:~/NEW# ./dptsnapp
+./dptsnapp: symbol lookup error: ./dptsnapp: undefined symbol: DP_TSN_LoadJsonSchedGatePorts
+root@am62pxx-evm:~/NEW# ls
+config.json  dptsnapp  libtsn.so  message_log
+root@am62pxx-evm:~/NEW# ./dptsnapp
+./dptsnapp: symbol lookup error: ./dptsnapp: undefined symbol: DP_TSN_LoadJsonSchedGatePorts
+root@am62pxx-evm:~/NEW#
+[   15.314109] kauditd_printk_skb: 2 callbacks suppressed
+[   15.314124] audit: type=1006 audit(1748723553.444:14): pid=953 uid=0 subj=kernel old-auid=4294967295 auid=1000 tty=(none) old-ses=4294967295 ses=1 res=1
+[   15.333067] audit: type=1300 audit(1748723553.444:14): arch=c00000b7 syscall=64 success=yes exit=4 a0=8 a1=ffffe7c4fe68 a2=4 a3=1 items=0 ppid=1 pid=953 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=1 comm="(systemd)" exe="/usr/lib/systemd/systemd-executor" subj=kernel key=(null)
+[   15.360915] audit: type=1327 audit(1748723553.444:14): proctitle="(systemd)"
+
+ _____                    _____           _         _
+|  _  |___ ___ ___ ___   |  _  |___ ___  |_|___ ___| |_
+|     |  _| .'| . | . |  |   __|  _| . | | | -_|  _|  _|
+|__|__|_| |__,|_  |___|  |__|  |_| |___|_| |___|___|_|
+              |___|                    |___|
+
+Arago Project am62pxx-evm ttyS2
+
+Arago 2025.01 am62pxx-evm ttyS2
+
+am62pxx-evm login:
+am62pxx-evm login: [   16.422121] PVR_K:  961: RGX Firmware image 'rgx.fw.36.53.104.796' loaded
+[   16.432998] PVR_K:  961: Shader binary image 'rgx.sh.36.53.104.796' loaded
+
+am62pxx-evm login:
+am62pxx-evm login:
+am62pxx-evm login: root
+[   19.252636] audit: type=1006 audit(1748723557.380:15): pid=992 uid=0 subj=kernel old-auid=4294967295 auid=0 tty=(none) old-ses=4294967295 ses=2 res=1
+[   19.266132] audit: type=1300 audit(1748723557.380:15): arch=c00000b7 syscall=64 success=yes exit=1 a0=8 a1=fffff8c0a618 a2=1 a3=1 items=0 ppid=1 pid=992 auid=0 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=2 comm="(systemd)" exe="/usr/lib/systemd/systemd-executor" subj=kernel key=(null)
+[   19.293702] audit: type=1327 audit(1748723557.380:15): proctitle="(systemd)"
+[   19.342451] audit: type=1334 audit(1748723557.472:16): prog-id=18 op=LOAD
+[   19.349300] audit: type=1300 audit(1748723557.472:16): arch=c00000b7 syscall=280 success=yes exit=8 a0=5 a1=ffffd8a92458 a2=90 a3=0 items=0 ppid=1 pid=992 auid=0 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=2 comm="systemd" exe="/usr/lib/systemd/systemd" subj=kernel key=(null)
+[   19.376104] audit: type=1327 audit(1748723557.472:16): proctitle="(systemd)"
+[   19.383296] audit: type=1334 audit(1748723557.472:17): prog-id=18 op=UNLOAD
+root@am62pxx-evm:~#
+root@am62pxx-evm:~#
+root@am62pxx-evm:~#
+root@am62pxx-evm:~#
+root@am62pxx-evm:~#
+root@am62pxx-evm:~# ls
+NEW  QA  TSN
+root@am62pxx-evm:~# cd NEW/
+root@am62pxx-evm:~/NEW# LS
+-sh: LS: command not found
+root@am62pxx-evm:~/NEW# ls
+config.json  dptsnapp  libtsn.so  message_log
+root@am62pxx-evm:~/NEW# cat config.json
+{
+    "interfaceType": 2,
+
+    "mac": {
+        "primaryMac": "0x7A, 0xC6, 0xCC, 0x33, 0x33, 0x33"
+    },
+
+    "eth": {
+        "hostMac": "04:25:e8:be:a5:9d"
+    },
+
+    "ptp": {
+        "switchMac": "0x7A, 0xC6, 0xBB, 0x11, 0x11, 0x11",
+        "domainNumber": 0,
+        "priority1": 200,
+        "priority2": 200,
+        "numberPtpPorts": 2,
+        "linkPortNumber": [2, 6, 0, 0, 0, 0],
+        "delayMechanism": 2,
+        "instanceType": 4
+    },
+
+    "ports": [
+        {
+            "enablePort": 1,
+            "mii": 1,
+            "miiClkDelays": {
+                "enableRxDelay": 0,
+                "enableTxDelay": 0,
+                "clkSelection": 0
+            },
+            "linkStatusPolarity": 1,
+            "phyType": 2,
+            "phyConfig": {
+                "autoNegEnable": true,
+                "phyPullupCtrl": 0,
+                "phyAddr": 0,
+                "speed": 2,
+                "duplexMode": 1,
+                "crossover": 2
+            }
+        },
+        {
+            "enablePort": 1,
+            "mii": 1,
+            "miiClkDelays": {
+                "enableRxDelay": 0,
+                "enableTxDelay": 1,
+                "clkSelection": 0
+            },
+            "linkStatusPolarity": 0,
+            "phyType": 2,
+            "phyConfig": {
+                "autoNegEnable": true,
+                "phyPullupCtrl": 0,
+                "phyAddr": 1,
+                "speed": 1,
+                "duplexMode": 1,
+                "crossover": 2
+            }
+        },
+        {
+            "enablePort": 1,
+            "mii": 1,
+            "miiClkDelays": {
+                "enableRxDelay": 0,
+                "enableTxDelay": 1,
+                "clkSelection": 0
+            },
+            "linkStatusPolarity": 0,
+            "phyType": 2,
+            "phyConfig": {
+                "autoNegEnable": true,
+                "phyPullupCtrl": 0,
+                "phyAddr": 2,
+                "speed": 2,
+                "duplexMode": 1,
+                "crossover": 2
+            }
+        },
+        {
+            "enablePort": 1,
+            "mii": 1,
+            "miiClkDelays": {
+                "enableRxDelay": 0,
+                "enableTxDelay": 0,
+                "clkSelection": 0
+            },
+            "linkStatusPolarity": 0,
+            "phyType": 2,
+            "phyConfig": {
+                "autoNegEnable": true,
+                "phyPullupCtrl": 0,
+                "phyAddr": 4,
+                "speed": 2,
+                "duplexMode": 1,
+                "crossover": 2
+            }
+        },
+        {
+            "enablePort": 1,
+            "mii": 1,
+            "miiClkDelays": {
+                "enableRxDelay": 0,
+                "enableTxDelay": 0,
+                "clkSelection": 0
+            },
+            "linkStatusPolarity": 0,
+            "phyType": 2,
+            "phyConfig": {
+                "autoNegEnable": true,
+                "phyPullupCtrl": 0,
+                "phyAddr": 8,
+                "speed": 2,
+                "duplexMode": 1,
+                "crossover": 2
+            }
+        },
+        {
+            "enablePort": 1,
+            "mii": 1,
+            "miiClkDelays": {
+                "enableRxDelay": 0,
+                "enableTxDelay": 0,
+                "clkSelection": 0
+            },
+            "linkStatusPolarity": 0,
+            "phyType": 2,
+            "phyConfig": {
+                "autoNegEnable": true,
+                "phyPullupCtrl": 0,
+                "phyAddr": 9,
+                "speed": 2,
+                "duplexMode": 1,
+                "crossover": 2
+            }
+        }
+    ],
+
+
+    "vlanConfig": [
+        {
+            "vlanId": 1,
+            "portMap": "0x00F0"
+        },
+        {
+            "vlanId": 100,
+            "portMap": "0x0FFF"
+        }
+    ],
+    "psfp": [
+        {
+            "streamFilter": {
+                "ingressPort": 2,
+                "priority": 4,
+                "maxSduSize": 850,
+                "blockOversizeFrame": false,
+                "streamGateRef": 255,
+                "flowMeterRef": 255
+            },
+            "streamLookup": {
+                "destinationMac": "00:00:00:00:22:22",
+                "vlanId": 1,
+                "egressPortMap": 8
+            }
+        },
+        {
+            "streamFilter": {
+                "ingressPort": 2,
+                "priority": 4,
+                "maxSduSize": 850,
+                "blockOversizeFrame": false,
+                "streamGateRef": 255,
+                "flowMeterRef": 255
+            },
+            "streamLookup": {
+                "destinationMac": "00:00:00:00:22:23",
+                "vlanId": 1,
+                "egressPortMap": 8
+            }
+        },
+        {
+            "streamFilter": {
+                "ingressPort": 2,
+                "priority": 4,
+                "maxSduSize": 850,
+                "blockOversizeFrame": false,
+                "streamGateRef": 255,
+                "flowMeterRef": 255
+            },
+            "streamLookup": {
+                "destinationMac": "00:00:00:00:22:24",
+                "vlanId": 1,
+                "egressPortMap": 8
+            }
+        }
+    ],
+    "frer": [
+            {
+                "nodeType": 0,
+                "streamIdType": 2,
+                "tagged": 1,
+                "sourceMac": "0x00, 0x08, 0x2D, 0x68, 0x00, 0x0B",
+                "vlan": 100,
+                "egressPortMap": [0, 1],
+                "ingressSplitPort": 5
+            },
+            {
+                "nodeType": 1,
+                "streamIdType": 2,
+                "tagged": 1,
+                "takeNoSequence": true,
+                "sourceMac": "0xC0, 0xD6, 0x0A, 0xF9, 0x69, 0xC9",
+                "vlan": 100,
+                "egressPortMap": [5],
+                "historyLength": 5,
+                "resetTimeout": 10000
+            }
+        ],
+
+        "TopologyRules": [
+            {
+                "sourcePort": 0,
+                "blockedPortMask": "0x02"
+            },
+            {
+                "sourcePort": 1,
+                "blockedPortMask": "0x01"
+            }
+        ],
+
+        "preemption": [
+            {
+                "port": 0,
+                "support": 1,
+                "ignorePeer": 1,
+                "minFragmentSize": 0,
+                "verifyPeriod": 10,
+                "verifyDisable": 0,
+                "expressQueueMask": "0x08"
+            },
+            {
+                "port": 1,
+                "support": 1,
+                "ignorePeer": 1,
+                "minFragmentSize": 0,
+                "verifyPeriod": 10,
+                "verifyDisable": 0,
+                "expressQueueMask": "0x08"
+            }
+        ],
+
+        "scheduledTraffic": [
+            {
+                "port": 0,
+                "gateEnabled": 1,
+                "configChange": 1,
+                "guardBandGateEvent": 0,
+                "guardBandHoldEvent": 0,
+                "adminGateStates": 255,
+                "adminCycleTimeNumerator": 1,
+                "adminCycleTimeDenominator": 2000,
+                "adminCycleTimeExtension": 0,
+                "adminBaseTimeSeconds": 0,
+                "adminBaseTimeNanoseconds": 0,
+                "controlList": [
+                    {
+                        "operationName": 2,
+                        "timeIntervalValue": 100000,
+                        "gateStateValue": "0x84"
+                    },
+                    {
+                        "operationName": 2,
+                        "timeIntervalValue": 150000,
+                        "gateStateValue": "0x82"
+                    },
+                    {
+                        "operationName": 2,
+                        "timeIntervalValue": 250000,
+                        "gateStateValue": "0x81"
+                    },
+                    {
+                        "operationName": 2,
+                        "timeIntervalValue": 0,
+                        "gateStateValue": "0x80"
+                    }
+                ]
+            },
+            {
+                "port": 1,
+                "gateEnabled": 1,
+                "configChange": 1,
+                "guardBandGateEvent": 0,
+                "guardBandHoldEvent": 0,
+                "adminGateStates": 255,
+                "adminCycleTimeNumerator": 1,
+                "adminCycleTimeDenominator": 2000,
+                "adminCycleTimeExtension": 0,
+                "adminBaseTimeSeconds": 0,
+                "adminBaseTimeNanoseconds": 0,
+                "controlList": [
+                    {
+                        "operationName": 2,
+                        "timeIntervalValue": 100000,
+                        "gateStateValue": "0x84"
+                    },
+                    {
+                        "operationName": 2,
+                        "timeIntervalValue": 150000,
+                        "gateStateValue": "0x82"
+                    },
+                    {
+                        "operationName": 2,
+                        "timeIntervalValue": 250000,
+                        "gateStateValue": "0x81"
+                    },
+                    {
+                        "operationName": 2,
+                        "timeIntervalValue": 0,
+                        "gateStateValue": "0x80"
+                    }
+                ]
+            }
+        ]
+}
+
+root@am62pxx-evm:~/NEW# vi config.json
+root@am62pxx-evm:~/NEW#
+root@am62pxx-evm:~/NEW#
+root@am62pxx-evm:~/NEW#
+root@am62pxx-evm:~/NEW#
+root@am62pxx-evm:~/NEW# ./dptsnapp
+[  100.703694] am65-cpsw-nuss 8000000.ethernet eth0: entered promiscuous mode
+[  100.710698] kauditd_printk_skb: 8 callbacks suppressed
+[  100.710705] audit: type=1700 audit(1748723638.832:20): dev=eth0 prom=256 old_prom=0 auid=4294967295 uid=0 gid=0 ses=4294967295
+[  100.727289] audit: type=1300 audit(1748723638.832:20): arch=c00000b7 syscall=208 success=yes exit=0 a0=4 a1=107 a2=1 a3=ffffc6502a10 items=0 ppid=1001 pid=1183 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsnapp" exe="/root/NEW/dptsnapp" subj=kernel key=(null)
+[  100.755513] audit: type=1327 audit(1748723638.832:20): proctitle="./dptsnapp"
+TSN initialization succeeded
+Press Ctrl+C to exit or Ctrl+\ to reset and exit.
+
+====================================
+        DP TSN API TEST MENU
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 1
+
+--- Firmware Details ---
+  Name                     : TSN Agent SES Application
+  Part number              : SC0000519
+  Firmware version         : 006
+  Build number             : 453
+  App info version         : 1
+
+====================================
+        DP TSN API TEST MENU
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 1
+
+--- Firmware Details ---
+  Name                     : TSN Agent SES Application
+  Part number              : SC0000519
+  Firmware version         : 006
+  Build number             : 453
+  App info version         : 1
+
+====================================
+        DP TSN API TEST MENU
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 1
+
+--- Firmware Details ---
+  Name                     : TSN Agent SES Application
+  Part number              : SC0000519
+  Firmware version         : 006
+  Build number             : 453
+  App info version         : 1
+
+====================================
+        DP TSN API TEST MENU
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 1
+
+--- Firmware Details ---
+  Name                     : TSN Agent SES Application
+  Part number              : SC0000519
+  Firmware version         : 006
+  Build number             : 453
+  App info version         : 1
+
+====================================
+        DP TSN API TEST MENU
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 0
+[  115.073031] am65-cpsw-nuss 8000000.ethernet eth0: left promiscuous mode
+[  115.079759] audit: type=1700 audit(1748723653.204:21): dev=eth0 prom=0 old_prom=256 auid=4294967295 uid=0 gid=0 ses=4294967295
+[  115.133668] audit: type=1300 audit(1748723653.204:21): arch=c00000b7 syscall=57 success=yes exit=0 a0=4 a1=0 a2=ffff83767828 a3=33f5b010 items=0 ppid=1001 pid=1183 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsnapp" exe="/root/NEW/dptsnapp" subj=kernel key=(null)
+[  115.162276] audit: type=1327 audit(1748723653.204:21): proctitle="./dptsnapp"
+root@am62pxx-evm:~/NEW# ./dptsnapp
+[  128.106617] am65-cpsw-nuss 8000000.ethernet eth0: entered promiscuous mode
+[  128.113714] audit: type=1700 audit(1748723666.236:22): dev=eth0 prom=256 old_prom=0 auid=4294967295 uid=0 gid=0 ses=4294967295
+[  128.125165] audit: type=1300 audit(1748723666.236:22): arch=c00000b7 syscall=208 success=yes exit=0 a0=4 a1=107 a2=1 a3=fffff5cd4cd0 items=0 ppid=1001 pid=1242 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsnapp" exe="/root/NEW/dptsnapp" subj=kernel key=(null)
+[  128.153404] audit: type=1327 audit(1748723666.236:22): proctitle="./dptsnapp"
+TSN initialization succeeded
+Press Ctrl+C to exit or Ctrl+\ to reset and exit.
+
+====================================
+        DP TSN API TEST MENU
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: ^\
+Switch reset succeeded
+[  131.146555] am65-cpsw-nuss 8000000.ethernet eth0: left promiscuous mode
+[  131.155111] audit: type=1700 audit(1748723669.276:23): dev=eth0 prom=0 old_prom=256 auid=4294967295 uid=0 gid=0 ses=4294967295
+[  131.209647] audit: type=1300 audit(1748723669.276:23): arch=c00000b7 syscall=57 success=yes exit=0 a0=4 a1=0 a2=ffffa3d6c828 a3=24e6c010 items=0 ppid=1001 pid=1242 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsnapp" exe="/root/NEW/dptsnapp" subj=kernel key=(null)
+[  131.238247] audit: type=1327 audit(1748723669.276:23): proctitle="./dptsnapp"
+root@am62pxx-evm:~/NEW#
+root@am62pxx-evm:~/NEW#
+root@am62pxx-evm:~/NEW#
+root@am62pxx-evm:~/NEW#
+root@am62pxx-evm:~/NEW# ./dptsnapp
+[ 1921.230631] am65-cpsw-nuss 8000000.ethernet eth0: entered promiscuous mode
+[ 1921.237643] audit: type=1700 audit(1748725459.360:24): dev=eth0 prom=256 old_prom=0 auid=4294967295 uid=0 gid=0 ses=4294967295
+[ 1921.249084] audit: type=1300 audit(1748725459.360:24): arch=c00000b7 syscall=208 success=yes exit=0 a0=4 a1=107 a2=1 a3=ffffe9ef12f0 items=0 ppid=1001 pid=4859 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsnapp" exe="/root/NEW/dptsnapp" subj=kernel key=(null)
+[ 1921.277305] audit: type=1327 audit(1748725459.360:24): proctitle="./dptsnapp"
+TSN initialization succeeded
+Press Ctrl+C to exit or Ctrl+\ to reset and exit.
+
+====================================
+        DP TSN API TEST MENU
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 1
+
+--- Firmware Details ---
+  Name                     : TSN Agent SES Application
+  Part number              : SC0000519
+  Firmware version         : 006
+  Build number             : 453
+  App info version         : 1
+
+====================================
+        DP TSN API TEST MENU
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 2
+
+--- Port Statistics ---
+  Port                     : 0
+  Counter                  :      Receive     Transmit
+  Bytes                    :        24586         1039
+  Unicast packets          :           13           12
+  Broadcast packets        :           29            0
+  Multicast packets        :           65            0
+  Error counters (sum)     :            0            0
+
+--- Port Statistics ---
+  Port                     : 1
+  Counter                  :      Receive     Transmit
+  Bytes                    :            0            0
+  Unicast packets          :            0            0
+  Broadcast packets        :            0            0
+  Multicast packets        :            0            0
+  Error counters (sum)     :            0            0
+
+--- Port Statistics ---
+  Port                     : 2
+  Counter                  :      Receive     Transmit
+  Bytes                    :            0            0
+  Unicast packets          :            0            0
+  Broadcast packets        :            0            0
+  Multicast packets        :            0            0
+  Error counters (sum)     :            0            0
+
+--- Port Statistics ---
+  Port                     : 3
+  Counter                  :      Receive     Transmit
+  Bytes                    :            0            0
+  Unicast packets          :            0            0
+  Broadcast packets        :            0            0
+  Multicast packets        :            0            0
+  Error counters (sum)     :            0            0
+
+--- Port Statistics ---
+  Port                     : 4
+  Counter                  :      Receive     Transmit
+  Bytes                    :            0            0
+  Unicast packets          :            0            0
+  Broadcast packets        :            0            0
+  Multicast packets        :            0            0
+  Error counters (sum)     :            0            0
+
+--- Port Statistics ---
+  Port                     : 5
+  Counter                  :      Receive     Transmit
+  Bytes                    :            0            0
+  Unicast packets          :            0            0
+  Broadcast packets        :            0            0
+  Multicast packets        :            0            0
+  Error counters (sum)     :            0            0
+
+====================================
+        DP TSN API TEST MENU
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 3
+
+--- PORT LINK STATE ---
+Port 0: Up
+Port 1: Down
+Port 2: Down
+Port 3: Down
+Port 4: Down
+Port 5: Down
+
+====================================
+        DP TSN API TEST MENU
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 3
+
+--- PORT LINK STATE ---
+Port 0: Up
+Port 1: Down
+Port 2: Down
+Port 3: Down
+Port 4: Down
+Port 5: Down
+
+====================================
+        DP TSN API TEST MENU
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 3
+
+--- PORT LINK STATE ---
+Port 0: Up
+Port 1: Down
+Port 2: Down
+Port 3: Down
+Port 4: Down
+Port 5: Up
+
+====================================
+        DP TSN API TEST MENU
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 3
+
+--- PORT LINK STATE ---
+Port 0: Up
+Port 1: Down
+Port 2: Down
+Port 3: Down
+Port 4: Down
+Port 5: Down
+
+====================================
+        DP TSN API TEST MENU
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 3
+
+--- PORT LINK STATE ---
+Port 0: Up
+Port 1: Down
+Port 2: Down
+Port 3: Down
+Port 4: Up
+Port 5: Down
+
+====================================
+        DP TSN API TEST MENU
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 3
+
+--- PORT LINK STATE ---
+Port 0: Up
+Port 1: Down
+Port 2: Down
+Port 3: Up
+Port 4: Down
+Port 5: Down
+
+====================================
+        DP TSN API TEST MENU
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 3
+
+--- PORT LINK STATE ---
+Port 0: Up
+Port 1: Down
+Port 2: Up
+Port 3: Down
+Port 4: Down
+Port 5: Down
+
+====================================
+        DP TSN API TEST MENU
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 3
+
+--- PORT LINK STATE ---
+Port 0: Up
+Port 1: Up
+Port 2: Down
+Port 3: Down
+Port 4: Down
+Port 5: Down
+
+====================================
+        DP TSN API TEST MENU
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 3
+
+--- PORT LINK STATE ---
+Port 0: Up
+Port 1: Down
+Port 2: Down
+Port 3: Down
+Port 4: Down
+Port 5: Down
+
+====================================
+        DP TSN API TEST MENU
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 4
+
+--- VLAN STATUS ---
+
+--- VLAN Status ---
+  Port                     : 0
+  VLAN ID                  : 1
+  VLAN mode                : Learning off, forwarding off
+  Port type                : Not a member
+
+--- VLAN Status ---
+  Port                     : 1
+  VLAN ID                  : 1
+  VLAN mode                : Learning off, forwarding off
+  Port type                : Not a member
+
+--- VLAN Status ---
+  Port                     : 2
+  VLAN ID                  : 1
+  VLAN mode                : Learning off, forwarding off
+  Port type                : Not a member
+
+--- VLAN Status ---
+  Port                     : 3
+  VLAN ID                  : 1
+  VLAN mode                : Learning off, forwarding off
+  Port type                : Not a member
+
+--- VLAN Status ---
+  Port                     : 4
+  VLAN ID                  : 1
+  VLAN mode                : Learning off, forwarding off
+  Port type                : Not a member
+
+--- VLAN Status ---
+  Port                     : 5
+  VLAN ID                  : 1
+  VLAN mode                : Learning off, forwarding off
+  Port type                : Not a member
+
+--- VLAN Status ---
+  Port                     : 0
+  VLAN ID                  : 100
+  VLAN mode                : Learning off, forwarding off
+  Port type                : Not a member
+
+--- VLAN Status ---
+  Port                     : 1
+  VLAN ID                  : 100
+  VLAN mode                : Learning off, forwarding off
+  Port type                : Not a member
+
+--- VLAN Status ---
+  Port                     : 2
+  VLAN ID                  : 100
+  VLAN mode                : Learning off, forwarding off
+  Port type                : Not a member
+
+--- VLAN Status ---
+  Port                     : 3
+  VLAN ID                  : 100
+  VLAN mode                : Learning off, forwarding off
+  Port type                : Not a member
+
+--- VLAN Status ---
+  Port                     : 4
+  VLAN ID                  : 100
+  VLAN mode                : Learning off, forwarding off
+  Port type                : Not a member
+
+--- VLAN Status ---
+  Port                     : 5
+  VLAN ID                  : 100
+  VLAN mode                : Learning off, forwarding off
+  Port type                : Not a member
+
+====================================
+        DP TSN API TEST MENU
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 5
+
+--- VLAN SETUP ---
+SUCCESS: VLAN 1 configured
+SUCCESS: VLAN 100 configured
+
+====================================
+        DP TSN API TEST MENU
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 4
+
+--- VLAN STATUS ---
+
+--- VLAN Status ---
+  Port                     : 0
+  VLAN ID                  : 1
+  VLAN mode                : Learning off, forwarding off
+  Port type                : Not a member
+
+--- VLAN Status ---
+  Port                     : 1
+  VLAN ID                  : 1
+  VLAN mode                : Learning off, forwarding off
+  Port type                : Not a member
+
+--- VLAN Status ---
+  Port                     : 2
+  VLAN ID                  : 1
+  VLAN mode                : Learning on, forwarding on
+  Port type                : Not a member
+
+--- VLAN Status ---
+  Port                     : 3
+  VLAN ID                  : 1
+  VLAN mode                : Learning on, forwarding on
+  Port type                : Not a member
+
+--- VLAN Status ---
+  Port                     : 4
+  VLAN ID                  : 1
+  VLAN mode                : Learning off, forwarding off
+  Port type                : Not a member
+
+--- VLAN Status ---
+  Port                     : 5
+  VLAN ID                  : 1
+  VLAN mode                : Learning off, forwarding off
+  Port type                : Not a member
+
+--- VLAN Status ---
+  Port                     : 0
+  VLAN ID                  : 100
+  VLAN mode                : Learning on, forwarding on
+  Port type                : Not a member
+
+--- VLAN Status ---
+  Port                     : 1
+  VLAN ID                  : 100
+  VLAN mode                : Learning on, forwarding on
+  Port type                : Not a member
+
+--- VLAN Status ---
+  Port                     : 2
+  VLAN ID                  : 100
+  VLAN mode                : Learning on, forwarding on
+  Port type                : Not a member
+
+--- VLAN Status ---
+  Port                     : 3
+  VLAN ID                  : 100
+  VLAN mode                : Learning on, forwarding on
+  Port type                : Not a member
+
+--- VLAN Status ---
+  Port                     : 4
+  VLAN ID                  : 100
+  VLAN mode                : Learning on, forwarding on
+  Port type                : Not a member
+
+--- VLAN Status ---
+  Port                     : 5
+  VLAN ID                  : 100
+  VLAN mode                : Learning on, forwarding on
+  Port type                : Not a member
+
+====================================
+        DP TSN API TEST MENU
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 6
+
+--- VLAN RESET ---
+Port [0]: VLAN reset OK
+Port [1]: VLAN reset OK
+Port [2]: VLAN reset OK
+Port [3]: VLAN reset OK
+Port [4]: VLAN reset OK
+Port [5]: VLAN reset OK
+
+====================================
+        DP TSN API TEST MENU
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 7
+ERROR: Failed to get PTP status
+
+====================================
+        DP TSN API TEST MENU
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 7
+ERROR: Failed to get PTP status
+
+====================================
+        DP TSN API TEST MENU
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 8
+
+--- SWITCH TIME ---
+ [1] Default instance
+ [2] By instance index
+ Select: 1
+ERROR: PTP instance 0 time unavailable (-1)
+
+====================================
+        DP TSN API TEST MENU
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 9
+
+--- PTP SETUP ---
+ERROR: PTP init failed
+
+====================================
+        DP TSN API TEST MENU
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 8
+
+--- SWITCH TIME ---
+ [1] Default instance
+ [2] By instance index
+ Select: 1
+ERROR: PTP instance 0 time unavailable (-2)
+
+====================================
+        DP TSN API TEST MENU
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option:
+Invalid option. Please select 0-24.
+
+
+
+Invalid option. Please select 0-24.
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 7
+ERROR: Failed to get PTP status
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 9
+
+--- PTP SETUP ---
+ERROR: PTP init failed
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: ^\
+
+Switch reset succeeded
+[ 2359.967172] am65-cpsw-nuss 8000000.ethernet eth0: left promiscuous mode
+[ 2359.975716] audit: type=1700 audit(1748725898.096:25): dev=eth0 prom=0 old_prom=256 auid=4294967295 uid=0 gid=0 ses=4294967295
+[ 2360.037647] audit: type=1300 audit(1748725898.096:25): arch=c00000b7 syscall=57 success=yes exit=0 a0=4 a1=0 a2=ffff9e412828 a3=1a538010 items=0 ppid=1001 pid=4859 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsnapp" exe="/root/NEW/dptsnapp" subj=kernel key=(null)
+[ 2360.066270] audit: type=1327 audit(1748725898.096:25): proctitle="./dptsnapp"
+root@am62pxx-evm:~/NEW# 
+root@am62pxx-evm:~/NEW# 
+root@am62pxx-evm:~/NEW# 
+root@am62pxx-evm:~/NEW# 
+root@am62pxx-evm:~/NEW# 
+root@am62pxx-evm:~/NEW# ./dptsnapp 
+[ 2365.026667] am65-cpsw-nuss 8000000.ethernet eth0: entered promiscuous mode
+[ 2365.033667] audit: type=1700 audit(1748725903.156:26): dev=eth0 prom=256 old_prom=0 auid=4294967295 uid=0 gid=0 ses=4294967295
+[ 2365.045108] audit: type=1300 audit(1748725903.156:26): arch=c00000b7 syscall=208 success=yes exit=0 a0=4 a1=107 a2=1 a3=ffffd29b3b10 items=0 ppid=1001 pid=5756 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsnapp" exe="/root/NEW/dptsnapp" subj=kernel key=(null)
+[ 2365.073330] audit: type=1327 audit(1748725903.156:26): proctitle="./dptsnapp"
+TSN initialization succeeded
+Press Ctrl+C to exit or Ctrl+\ to reset and exit.
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 9
+
+--- PTP SETUP ---
+ERROR: PTP init failed
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: ^\
+
+Switch reset succeeded
+[ 2382.591181] am65-cpsw-nuss 8000000.ethernet eth0: left promiscuous mode
+[ 2382.599669] audit: type=1700 audit(1748725920.720:27): dev=eth0 prom=0 old_prom=256 auid=4294967295 uid=0 gid=0 ses=4294967295
+[ 2382.677655] audit: type=1300 audit(1748725920.720:27): arch=c00000b7 syscall=57 success=yes exit=0 a0=4 a1=0 a2=ffffaca71828 a3=9b4f010 items=0 ppid=1001 pid=5756 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsnapp" exe="/root/NEW/dptsnapp" subj=kernel key=(null)
+[ 2382.706173] audit: type=1327 audit(1748725920.720:27): proctitle="./dptsnapp"
+root@am62pxx-evm:~/NEW# 
+root@am62pxx-evm:~/NEW# cat config.json 
+{
+    "interfaceType": 2,
+
+    "mac": {
+        "primaryMac": "0x7A, 0xC6, 0xBB, 0x11, 0x11, 0x11"
+    },
+
+    "eth": {
+	"hostMac": "04:25:e8:be:a5:9d"
+    },
+
+    "ptp": {
+        "switchMac": "0x7A, 0xC6, 0xBB, 0x11, 0x11, 0x11",
+        "domainNumber": 0,
+        "priority1": 200,
+        "priority2": 200,
+        "numberPtpPorts": 2,
+        "linkPortNumber": [2, 6, 0, 0, 0, 0],
+        "delayMechanism": 2,
+        "instanceType": 4
+    },
+    
+    "ports": [
+        {
+            "enablePort": 1,
+            "mii": 1,
+            "miiClkDelays": {
+                "enableRxDelay": 0,
+                "enableTxDelay": 0,
+                "clkSelection": 0
+            },
+            "linkStatusPolarity": 1,
+            "phyType": 2,
+            "phyConfig": {
+                "autoNegEnable": true,
+                "phyPullupCtrl": 0,
+                "phyAddr": 0,
+                "speed": 2,
+                "duplexMode": 1,
+                "crossover": 2
+            }
+        },
+        {
+            "enablePort": 1,
+            "mii": 1,
+            "miiClkDelays": {
+                "enableRxDelay": 0,
+                "enableTxDelay": 1,
+                "clkSelection": 0
+            },
+            "linkStatusPolarity": 0,
+            "phyType": 2,
+            "phyConfig": {
+                "autoNegEnable": true,
+                "phyPullupCtrl": 0,
+                "phyAddr": 1,
+                "speed": 1,
+                "duplexMode": 1,
+                "crossover": 2
+            }
+        },
+        {
+            "enablePort": 1,
+            "mii": 1,
+            "miiClkDelays": {
+                "enableRxDelay": 0,
+                "enableTxDelay": 1,
+                "clkSelection": 0
+            },
+            "linkStatusPolarity": 0,
+            "phyType": 2,
+            "phyConfig": {
+                "autoNegEnable": true,
+                "phyPullupCtrl": 0,
+                "phyAddr": 2,
+                "speed": 2,
+                "duplexMode": 1,
+                "crossover": 2
+            }
+        },
+        {
+            "enablePort": 1,
+            "mii": 1,
+            "miiClkDelays": {
+                "enableRxDelay": 0,
+                "enableTxDelay": 0,
+                "clkSelection": 0
+            },
+            "linkStatusPolarity": 0,
+            "phyType": 2,
+            "phyConfig": {
+                "autoNegEnable": true,
+                "phyPullupCtrl": 0,
+                "phyAddr": 4,
+                "speed": 2,
+                "duplexMode": 1,
+                "crossover": 2
+            }
+        },
+        {
+            "enablePort": 1,
+            "mii": 1,
+            "miiClkDelays": {
+                "enableRxDelay": 0,
+                "enableTxDelay": 0,
+                "clkSelection": 0
+            },
+            "linkStatusPolarity": 0,
+            "phyType": 2,
+            "phyConfig": {
+                "autoNegEnable": true,
+                "phyPullupCtrl": 0,
+                "phyAddr": 8,
+                "speed": 2,
+                "duplexMode": 1,
+                "crossover": 2
+            }
+        },
+        {
+            "enablePort": 1,
+            "mii": 1,
+            "miiClkDelays": {
+                "enableRxDelay": 0,
+                "enableTxDelay": 0,
+                "clkSelection": 0
+            },
+            "linkStatusPolarity": 0,
+            "phyType": 2,
+            "phyConfig": {
+                "autoNegEnable": true,
+                "phyPullupCtrl": 0,
+                "phyAddr": 9,
+                "speed": 2,
+                "duplexMode": 1,
+                "crossover": 2
+            }
+        }
+    ],
+
+
+    "vlanConfig": [
+        {
+            "vlanId": 1,
+            "portMap": "0x00F0"
+        },
+        {
+            "vlanId": 100,
+            "portMap": "0x0FFF"
+        }
+    ],
+    "psfp": [
+        {
+            "streamFilter": {
+                "ingressPort": 2,
+                "priority": 4,
+                "maxSduSize": 850,
+                "blockOversizeFrame": false,
+                "streamGateRef": 255,
+                "flowMeterRef": 255
+            },
+            "streamLookup": {
+                "destinationMac": "00:00:00:00:22:22",
+                "vlanId": 1,
+                "egressPortMap": 8
+            }
+        },
+        {
+            "streamFilter": {
+                "ingressPort": 2,
+                "priority": 4,
+                "maxSduSize": 850,
+                "blockOversizeFrame": false,
+                "streamGateRef": 255,
+                "flowMeterRef": 255
+            },
+            "streamLookup": {
+                "destinationMac": "00:00:00:00:22:23",
+                "vlanId": 1,
+                "egressPortMap": 8
+            }
+        },
+        {
+            "streamFilter": {
+                "ingressPort": 2,
+                "priority": 4,
+                "maxSduSize": 850,
+                "blockOversizeFrame": false,
+                "streamGateRef": 255,
+                "flowMeterRef": 255
+            },
+            "streamLookup": {
+                "destinationMac": "00:00:00:00:22:24",
+                "vlanId": 1,
+                "egressPortMap": 8
+            }
+        }
+    ],
+    "frer": [
+            {
+                "nodeType": 0,
+                "streamIdType": 2,
+                "tagged": 1,
+                "sourceMac": "0x00, 0x08, 0x2D, 0x68, 0x00, 0x0B",
+                "vlan": 100,
+                "egressPortMap": [0, 1],
+                "ingressSplitPort": 5
+            },
+            {
+                "nodeType": 1,
+                "streamIdType": 2,
+                "tagged": 1,
+                "takeNoSequence": true,
+                "sourceMac": "0xC0, 0xD6, 0x0A, 0xF9, 0x69, 0xC9",
+                "vlan": 100,
+                "egressPortMap": [5],
+                "historyLength": 5,
+                "resetTimeout": 10000
+            }
+        ],
+    
+        "TopologyRules": [
+            {
+                "sourcePort": 0,
+                "blockedPortMask": "0x02"
+            },
+            {
+                "sourcePort": 1,
+                "blockedPortMask": "0x01"
+            }
+        ],
+
+        "preemption": [
+            {
+                "port": 0,
+                "support": 1,
+                "ignorePeer": 1,
+                "minFragmentSize": 0,
+                "verifyPeriod": 10,
+                "verifyDisable": 0,
+                "expressQueueMask": "0x08"
+            },
+            {
+                "port": 1,
+                "support": 1,
+                "ignorePeer": 1,
+                "minFragmentSize": 0,
+                "verifyPeriod": 10,
+                "verifyDisable": 0,
+                "expressQueueMask": "0x08"
+            }
+        ],
+
+        "scheduledTraffic": [
+            {
+                "port": 0,
+                "gateEnabled": 1,
+                "configChange": 1,
+                "guardBandGateEvent": 0,
+                "guardBandHoldEvent": 0,
+                "adminGateStates": 255,
+                "adminCycleTimeNumerator": 1,
+                "adminCycleTimeDenominator": 2000,
+                "adminCycleTimeExtension": 0,
+                "adminBaseTimeSeconds": 0,
+                "adminBaseTimeNanoseconds": 0,
+                "controlList": [
+                    {
+                        "operationName": 2,
+                        "timeIntervalValue": 100000,
+                        "gateStateValue": "0x84"
+                    },
+                    {
+                        "operationName": 2,
+                        "timeIntervalValue": 150000,
+                        "gateStateValue": "0x82"
+                    },
+                    {
+                        "operationName": 2,
+                        "timeIntervalValue": 250000,
+                        "gateStateValue": "0x81"
+                    },
+                    {
+                        "operationName": 2,
+                        "timeIntervalValue": 0,
+                        "gateStateValue": "0x80"
+                    }
+                ]
+            },
+            {
+                "port": 1,
+                "gateEnabled": 1,
+                "configChange": 1,
+                "guardBandGateEvent": 0,
+                "guardBandHoldEvent": 0,
+                "adminGateStates": 255,
+                "adminCycleTimeNumerator": 1,
+                "adminCycleTimeDenominator": 2000,
+                "adminCycleTimeExtension": 0,
+                "adminBaseTimeSeconds": 0,
+                "adminBaseTimeNanoseconds": 0,
+                "controlList": [
+                    {
+                        "operationName": 2,
+                        "timeIntervalValue": 100000,
+                        "gateStateValue": "0x84"
+                    },
+                    {
+                        "operationName": 2,
+                        "timeIntervalValue": 150000,
+                        "gateStateValue": "0x82"
+                    },
+                    {
+                        "operationName": 2,
+                        "timeIntervalValue": 250000,
+                        "gateStateValue": "0x81"
+                    },
+                    {
+                        "operationName": 2,
+                        "timeIntervalValue": 0,
+                        "gateStateValue": "0x80"
+                    }
+                ]
+            }
+        ]
+}
+
+root@am62pxx-evm:~/NEW# cat config.json 
+{
+    "interfaceType": 2,
+
+    "mac": {
+        "primaryMac": "0x7A, 0xC6, 0xBB, 0x11, 0x11, 0x11"
+    },
+
+    "eth": {
+	"hostMac": "04:25:e8:be:a5:9d"
+    },
+
+    "ptp": {
+        "switchMac": "0x7A, 0xC6, 0xBB, 0x11, 0x11, 0x11",
+        "domainNumber": 0,
+        "priority1": 200,
+        "priority2": 200,
+        "numberPtpPorts": 2,
+        "linkPortNumber": [2, 6, 0, 0, 0, 0],
+        "delayMechanism": 2,
+        "instanceType": 4
+    },
+    
+    "ports": [
+        {
+            "enablePort": 1,
+            "mii": 1,
+            "miiClkDelays": {
+                "enableRxDelay": 0,
+                "enableTxDelay": 0,
+                "clkSelection": 0
+            },
+            "linkStatusPolarity": 1,
+            "phyType": 2,
+            "phyConfig": {
+                "autoNegEnable": true,
+                "phyPullupCtrl": 0,
+                "phyAddr": 0,
+                "speed": 2,
+                "duplexMode": 1,
+                "crossover": 2
+            }
+        },
+        {
+            "enablePort": 1,
+            "mii": 1,
+            "miiClkDelays": {
+                "enableRxDelay": 0,
+                "enableTxDelay": 1,
+                "clkSelection": 0
+            },
+            "linkStatusPolarity": 0,
+            "phyType": 2,
+            "phyConfig": {
+                "autoNegEnable": true,
+                "phyPullupCtrl": 0,
+                "phyAddr": 1,
+                "speed": 1,
+                "duplexMode": 1,
+                "crossover": 2
+            }
+        },
+        {
+            "enablePort": 1,
+            "mii": 1,
+            "miiClkDelays": {
+                "enableRxDelay": 0,
+                "enableTxDelay": 1,
+                "clkSelection": 0
+            },
+            "linkStatusPolarity": 0,
+            "phyType": 2,
+            "phyConfig": {
+                "autoNegEnable": true,
+                "phyPullupCtrl": 0,
+                "phyAddr": 2,
+                "speed": 2,
+                "duplexMode": 1,
+                "crossover": 2
+            }
+        },
+        {
+            "enablePort": 1,
+            "mii": 1,
+            "miiClkDelays": {
+                "enableRxDelay": 0,
+                "enableTxDelay": 0,
+                "clkSelection": 0
+            },
+            "linkStatusPolarity": 0,
+            "phyType": 2,
+            "phyConfig": {
+                "autoNegEnable": true,
+                "phyPullupCtrl": 0,
+                "phyAddr": 4,
+                "speed": 2,
+                "duplexMode": 1,
+                "crossover": 2
+            }
+        },
+        {
+            "enablePort": 1,
+            "mii": 1,
+            "miiClkDelays": {
+                "enableRxDelay": 0,
+                "enableTxDelay": 0,
+                "clkSelection": 0
+            },
+            "linkStatusPolarity": 0,
+            "phyType": 2,
+            "phyConfig": {
+                "autoNegEnable": true,
+                "phyPullupCtrl": 0,
+                "phyAddr": 8,
+                "speed": 2,
+                "duplexMode": 1,
+                "crossover": 2
+            }
+        },
+        {
+            "enablePort": 1,
+            "mii": 1,
+            "miiClkDelays": {
+                "enableRxDelay": 0,
+                "enableTxDelay": 0,
+                "clkSelection": 0
+            },
+            "linkStatusPolarity": 0,
+            "phyType": 2,
+            "phyConfig": {
+                "autoNegEnable": true,
+                "phyPullupCtrl": 0,
+                "phyAddr": 9,
+                "speed": 2,
+                "duplexMode": 1,
+                "crossover": 2
+            }
+        }
+    ],
+
+
+    "vlanConfig": [
+        {
+            "vlanId": 1,
+            "portMap": "0x00F0"
+        },
+        {
+            "vlanId": 100,
+            "portMap": "0x0FFF"
+        }
+    ],
+    "psfp": [
+        {
+            "streamFilter": {
+                "ingressPort": 2,
+                "priority": 4,
+                "maxSduSize": 850,
+                "blockOversizeFrame": false,
+                "streamGateRef": 255,
+                "flowMeterRef": 255
+            },
+            "streamLookup": {
+                "destinationMac": "00:00:00:00:22:22",
+                "vlanId": 1,
+                "egressPortMap": 8
+            }
+        },
+        {
+            "streamFilter": {
+                "ingressPort": 2,
+                "priority": 4,
+                "maxSduSize": 850,
+                "blockOversizeFrame": false,
+                "streamGateRef": 255,
+                "flowMeterRef": 255
+            },
+            "streamLookup": {
+                "destinationMac": "00:00:00:00:22:23",
+                "vlanId": 1,
+                "egressPortMap": 8
+            }
+        },
+        {
+            "streamFilter": {
+                "ingressPort": 2,
+                "priority": 4,
+                "maxSduSize": 850,
+                "blockOversizeFrame": false,
+                "streamGateRef": 255,
+                "flowMeterRef": 255
+            },
+            "streamLookup": {
+                "destinationMac": "00:00:00:00:22:24",
+                "vlanId": 1,
+                "egressPortMap": 8
+            }
+        }
+    ],
+    "frer": [
+            {
+                "nodeType": 0,
+                "streamIdType": 2,
+                "tagged": 1,
+                "sourceMac": "0x00, 0x08, 0x2D, 0x68, 0x00, 0x0B",
+                "vlan": 100,
+                "egressPortMap": [0, 1],
+                "ingressSplitPort": 5
+            },
+            {
+                "nodeType": 1,
+                "streamIdType": 2,
+                "tagged": 1,
+                "takeNoSequence": true,
+                "sourceMac": "0xC0, 0xD6, 0x0A, 0xF9, 0x69, 0xC9",
+                "vlan": 100,
+                "egressPortMap": [5],
+                "historyLength": 5,
+                "resetTimeout": 10000
+            }
+        ],
+    
+        "TopologyRules": [
+            {
+                "sourcePort": 0,
+                "blockedPortMask": "0x02"
+            },
+            {
+                "sourcePort": 1,
+                "blockedPortMask": "0x01"
+            }
+        ],
+
+        "preemption": [
+            {
+                "port": 0,
+                "support": 1,
+                "ignorePeer": 1,
+                "minFragmentSize": 0,
+                "verifyPeriod": 10,
+                "verifyDisable": 0,
+                "expressQueueMask": "0x08"
+            },
+            {
+                "port": 1,
+                "support": 1,
+                "ignorePeer": 1,
+                "minFragmentSize": 0,
+                "verifyPeriod": 10,
+                "verifyDisable": 0,
+                "expressQueueMask": "0x08"
+            }
+        ],
+
+        "scheduledTraffic": [
+            {
+                "port": 0,
+                "gateEnabled": 1,
+                "configChange": 1,
+                "guardBandGateEvent": 0,
+                "guardBandHoldEvent": 0,
+                "adminGateStates": 255,
+                "adminCycleTimeNumerator": 1,
+                "adminCycleTimeDenominator": 2000,
+                "adminCycleTimeExtension": 0,
+                "adminBaseTimeSeconds": 0,
+                "adminBaseTimeNanoseconds": 0,
+                "controlList": [
+                    {
+                        "operationName": 2,
+                        "timeIntervalValue": 100000,
+                        "gateStateValue": "0x84"
+                    },
+                    {
+                        "operationName": 2,
+                        "timeIntervalValue": 150000,
+                        "gateStateValue": "0x82"
+                    },
+                    {
+                        "operationName": 2,
+                        "timeIntervalValue": 250000,
+                        "gateStateValue": "0x81"
+                    },
+                    {
+                        "operationName": 2,
+                        "timeIntervalValue": 0,
+                        "gateStateValue": "0x80"
+                    }
+                ]
+            },
+            {
+                "port": 1,
+                "gateEnabled": 1,
+                "configChange": 1,
+                "guardBandGateEvent": 0,
+                "guardBandHoldEvent": 0,
+                "adminGateStates": 255,
+                "adminCycleTimeNumerator": 1,
+                "adminCycleTimeDenominator": 2000,
+                "adminCycleTimeExtension": 0,
+                "adminBaseTimeSeconds": 0,
+                "adminBaseTimeNanoseconds": 0,
+                "controlList": [
+                    {
+                        "operationName": 2,
+                        "timeIntervalValue": 100000,
+                        "gateStateValue": "0x84"
+                    },
+                    {
+                        "operationName": 2,
+                        "timeIntervalValue": 150000,
+                        "gateStateValue": "0x82"
+                    },
+                    {
+                        "operationName": 2,
+                        "timeIntervalValue": 250000,
+                        "gateStateValue": "0x81"
+                    },
+                    {
+                        "operationName": 2,
+                        "timeIntervalValue": 0,
+                        "gateStateValue": "0x80"
+                    }
+                ]
+            }
+        ]
+}
+
+root@am62pxx-evm:~/NEW# cat config.json [5P./dptsnapp 
+[ 2420.186711] am65-cpsw-nuss 8000000.ethernet eth0: entered promiscuous mode
+[ 2420.193735] audit: type=1700 audit(1748725958.316:28): dev=eth0 prom=256 old_prom=0 auid=4294967295 uid=0 gid=0 ses=4294967295
+[ 2420.205197] audit: type=1300 audit(1748725958.316:28): arch=c00000b7 syscall=208 success=yes exit=0 a0=4 a1=107 a2=1 a3=fffffe034be0 items=0 ppid=1001 pid=5872 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsnapp" exe="/root/NEW/dptsnapp" subj=kernel key=(null)
+[ 2420.233428] audit: type=1327 audit(1748725958.316:28): proctitle="./dptsnapp"
+TSN initialization succeeded
+Press Ctrl+C to exit or Ctrl+\ to reset and exit.
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: ^\
+
+Switch reset succeeded
+[ 2426.639228] am65-cpsw-nuss 8000000.ethernet eth0: left promiscuous mode
+[ 2426.647724] audit: type=1700 audit(1748725964.772:29): dev=eth0 prom=0 old_prom=256 auid=4294967295 uid=0 gid=0 ses=4294967295
+[ 2426.709644] audit: type=1300 audit(1748725964.772:29): arch=c00000b7 syscall=57 success=yes exit=0 a0=4 a1=0 a2=ffff9a65d828 a3=3422f010 items=0 ppid=1001 pid=5872 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsnapp" exe="/root/NEW/dptsnapp" subj=kernel key=(null)
+[ 2426.738244] audit: type=1327 audit(1748725964.772:29): proctitle="./dptsnapp"
+root@am62pxx-evm:~/NEW# 
+root@am62pxx-evm:~/NEW# ./dptsnapp 
+[ 2429.418608] am65-cpsw-nuss 8000000.ethernet eth0: entered promiscuous mode
+[ 2429.425619] audit: type=1700 audit(1748725967.548:30): dev=eth0 prom=256 old_prom=0 auid=4294967295 uid=0 gid=0 ses=4294967295
+[ 2429.437059] audit: type=1300 audit(1748725967.548:30): arch=c00000b7 syscall=208 success=yes exit=0 a0=4 a1=107 a2=1 a3=ffffc7a15be0 items=0 ppid=1001 pid=5893 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsnapp" exe="/root/NEW/dptsnapp" subj=kernel key=(null)
+[ 2429.465293] audit: type=1327 audit(1748725967.548:30): proctitle="./dptsnapp"
+TSN initialization succeeded
+Press Ctrl+C to exit or Ctrl+\ to reset and exit.
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 9
+
+--- PTP SETUP ---
+ERROR: PTP init failed
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 10
+
+--- PPS SETUP ---
+SUCCESS: PPS input capture initialized
+ERROR: PPS callback registration failed
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 11
+
+--- PTP DIAGNOSTIC PULSE ---
+ [1] Enable
+ [2] Disable
+ Select: 1
+SUCCESS: Diagnostic pulse enabled
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 13
+No active FRER recovery streams. Run option 14 first.
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 14
+
+--- FRER SETUP ---
+SUCCESS: FRER configured
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 1 13
+
+FRER recovery index 0
+
+--- FRER Listener Statistics ---
+  Ports reported           : 6
+
+  Port                     : 0
+  Streams                  : 0
+  Packets passed           : 0
+  Packets discarded        : 0
+  Out-of-order packets     : 0
+  Packets lost             : 0
+  Tagless packets          : 0
+  Resets                   : 0
+  Encoder error packets    : 0
+
+  Port                     : 1
+  Streams                  : 0
+  Packets passed           : 0
+  Packets discarded        : 0
+  Out-of-order packets     : 0
+  Packets lost             : 0
+  Tagless packets          : 0
+  Resets                   : 0
+  Encoder error packets    : 0
+
+  Port                     : 2
+  Streams                  : 0
+  Packets passed           : 0
+  Packets discarded        : 0
+  Out-of-order packets     : 0
+  Packets lost             : 0
+  Tagless packets          : 0
+  Resets                   : 0
+  Encoder error packets    : 0
+
+  Port                     : 3
+  Streams                  : 0
+  Packets passed           : 0
+  Packets discarded        : 0
+  Out-of-order packets     : 0
+  Packets lost             : 0
+  Tagless packets          : 0
+  Resets                   : 0
+  Encoder error packets    : 0
+
+  Port                     : 4
+  Streams                  : 0
+  Packets passed           : 0
+  Packets discarded        : 0
+  Out-of-order packets     : 0
+  Packets lost             : 0
+  Tagless packets          : 0
+  Resets                   : 0
+  Encoder error packets    : 0
+
+  Port                     : 5
+  Streams                  : 0
+  Packets passed           : 0
+  Packets discarded        : 0
+  Out-of-order packets     : 0
+  Packets lost             : 0
+  Tagless packets          : 0
+  Resets                   : 0
+  Encoder error packets    : 0
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 15
+
+--- FRER DEINIT ---
+SUCCESS: FRER deinitialized
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 13
+No active FRER recovery streams. Run option 14 first.
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 15
+
+--- FRER DEINIT ---
+SUCCESS: FRER deinitialized
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 16
+
+--- PREEMPTION STATUS ---
+
+--- Frame Preemption Status ---
+  Port                     : 0
+  Supported                : No
+  Transmit enabled         : No
+  Transmit state           : Inactive
+  Verification enabled     : Yes
+  Verification state       : Initial
+  Verification interval    : 10 ms
+  Min. non-final fragment  : 64 bytes
+  Frame assembly errors    : 0
+  Frame SMD errors         : 0
+  Frames reassembled       : 0
+  Fragments received       : 0
+  Fragments transmitted    : 0
+  Hold events              : 0
+
+--- Frame Preemption Status ---
+  Port                     : 1
+  Supported                : No
+  Transmit enabled         : No
+  Transmit state           : Inactive
+  Verification enabled     : Yes
+  Verification state       : Initial
+  Verification interval    : 10 ms
+  Min. non-final fragment  : 64 bytes
+  Frame assembly errors    : 0
+  Frame SMD errors         : 0
+  Frames reassembled       : 0
+  Fragments received       : 0
+  Fragments transmitted    : 0
+  Hold events              : 0
+
+--- Frame Preemption Status ---
+  Port                     : 2
+  Supported                : No
+  Transmit enabled         : No
+  Transmit state           : Inactive
+  Verification enabled     : Yes
+  Verification state       : Initial
+  Verification interval    : 10 ms
+  Min. non-final fragment  : 64 bytes
+  Frame assembly errors    : 0
+  Frame SMD errors         : 0
+  Frames reassembled       : 0
+  Fragments received       : 0
+  Fragments transmitted    : 0
+  Hold events              : 0
+
+--- Frame Preemption Status ---
+  Port                     : 3
+  Supported                : No
+  Transmit enabled         : No
+  Transmit state           : Inactive
+  Verification enabled     : Yes
+  Verification state       : Initial
+  Verification interval    : 10 ms
+  Min. non-final fragment  : 64 bytes
+  Frame assembly errors    : 0
+  Frame SMD errors         : 0
+  Frames reassembled       : 0
+  Fragments received       : 0
+  Fragments transmitted    : 0
+  Hold events              : 0
+
+--- Frame Preemption Status ---
+  Port                     : 4
+  Supported                : No
+  Transmit enabled         : No
+  Transmit state           : Inactive
+  Verification enabled     : Yes
+  Verification state       : Initial
+  Verification interval    : 10 ms
+  Min. non-final fragment  : 64 bytes
+  Frame assembly errors    : 0
+  Frame SMD errors         : 0
+  Frames reassembled       : 0
+  Fragments received       : 0
+  Fragments transmitted    : 0
+  Hold events              : 0
+
+--- Frame Preemption Status ---
+  Port                     : 5
+  Supported                : No
+  Transmit enabled         : No
+  Transmit state           : Inactive
+  Verification enabled     : Yes
+  Verification state       : Initial
+  Verification interval    : 10 ms
+  Min. non-final fragment  : 64 bytes
+  Frame assembly errors    : 0
+  Frame SMD errors         : 0
+  Frames reassembled       : 0
+  Fragments received       : 0
+  Fragments transmitted    : 0
+  Hold events              : 0
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 17
+
+--- PREEMPTION SETUP ---
+SUCCESS: Preemption configured
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 16
+
+--- PREEMPTION STATUS ---
+
+--- Frame Preemption Status ---
+  Port                     : 0
+  Supported                : Yes
+  Transmit enabled         : Yes
+  Transmit state           : Inactive
+  Verification enabled     : Yes
+  Verification state       : Failed
+  Verification interval    : 10 ms
+  Min. non-final fragment  : 64 bytes
+  Frame assembly errors    : 0
+  Frame SMD errors         : 0
+  Frames reassembled       : 0
+  Fragments received       : 0
+  Fragments transmitted    : 0
+  Hold events              : 0
+
+--- Frame Preemption Status ---
+  Port                     : 1
+  Supported                : Yes
+  Transmit enabled         : No
+  Transmit state           : Inactive
+  Verification enabled     : Yes
+  Verification state       : Initial
+  Verification interval    : 10 ms
+  Min. non-final fragment  : 64 bytes
+  Frame assembly errors    : 0
+  Frame SMD errors         : 0
+  Frames reassembled       : 0
+  Fragments received       : 0
+  Fragments transmitted    : 0
+  Hold events              : 0
+
+--- Frame Preemption Status ---
+  Port                     : 2
+  Supported                : No
+  Transmit enabled         : No
+  Transmit state           : Inactive
+  Verification enabled     : Yes
+  Verification state       : Initial
+  Verification interval    : 10 ms
+  Min. non-final fragment  : 64 bytes
+  Frame assembly errors    : 0
+  Frame SMD errors         : 0
+  Frames reassembled       : 0
+  Fragments received       : 0
+  Fragments transmitted    : 0
+  Hold events              : 0
+
+--- Frame Preemption Status ---
+  Port                     : 3
+  Supported                : No
+  Transmit enabled         : No
+  Transmit state           : Inactive
+  Verification enabled     : Yes
+  Verification state       : Initial
+  Verification interval    : 10 ms
+  Min. non-final fragment  : 64 bytes
+  Frame assembly errors    : 0
+  Frame SMD errors         : 0
+  Frames reassembled       : 0
+  Fragments received       : 0
+  Fragments transmitted    : 0
+  Hold events              : 0
+
+--- Frame Preemption Status ---
+  Port                     : 4
+  Supported                : No
+  Transmit enabled         : No
+  Transmit state           : Inactive
+  Verification enabled     : Yes
+  Verification state       : Initial
+  Verification interval    : 10 ms
+  Min. non-final fragment  : 64 bytes
+  Frame assembly errors    : 0
+  Frame SMD errors         : 0
+  Frames reassembled       : 0
+  Fragments received       : 0
+  Fragments transmitted    : 0
+  Hold events              : 0
+
+--- Frame Preemption Status ---
+  Port                     : 5
+  Supported                : No
+  Transmit enabled         : No
+  Transmit state           : Inactive
+  Verification enabled     : Yes
+  Verification state       : Initial
+  Verification interval    : 10 ms
+  Min. non-final fragment  : 64 bytes
+  Frame assembly errors    : 0
+  Frame SMD errors         : 0
+  Frames reassembled       : 0
+  Fragments received       : 0
+  Fragments transmitted    : 0
+  Hold events              : 0
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 18
+
+--- DISABLE PREEMPTION ---
+Enter MAC port (1-6): 
+ERROR: Invalid MAC port
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 18
+
+--- DISABLE PREEMPTION ---
+Enter MAC port (1-6): 1
+SUCCESS: Preemption disabled on MAC port 1
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 16
+
+--- PREEMPTION STATUS ---
+
+--- Frame Preemption Status ---
+  Port                     : 0
+  Supported                : No
+  Transmit enabled         : No
+  Transmit state           : Inactive
+  Verification enabled     : Yes
+  Verification state       : Initial
+  Verification interval    : 10 ms
+  Min. non-final fragment  : 64 bytes
+  Frame assembly errors    : 0
+  Frame SMD errors         : 0
+  Frames reassembled       : 0
+  Fragments received       : 0
+  Fragments transmitted    : 0
+  Hold events              : 0
+
+--- Frame Preemption Status ---
+  Port                     : 1
+  Supported                : Yes
+  Transmit enabled         : No
+  Transmit state           : Inactive
+  Verification enabled     : Yes
+  Verification state       : Initial
+  Verification interval    : 10 ms
+  Min. non-final fragment  : 64 bytes
+  Frame assembly errors    : 0
+  Frame SMD errors         : 0
+  Frames reassembled       : 0
+  Fragments received       : 0
+  Fragments transmitted    : 0
+  Hold events              : 0
+
+--- Frame Preemption Status ---
+  Port                     : 2
+  Supported                : No
+  Transmit enabled         : No
+  Transmit state           : Inactive
+  Verification enabled     : Yes
+  Verification state       : Initial
+  Verification interval    : 10 ms
+  Min. non-final fragment  : 64 bytes
+  Frame assembly errors    : 0
+  Frame SMD errors         : 0
+  Frames reassembled       : 0
+  Fragments received       : 0
+  Fragments transmitted    : 0
+  Hold events              : 0
+
+--- Frame Preemption Status ---
+  Port                     : 3
+  Supported                : No
+  Transmit enabled         : No
+  Transmit state           : Inactive
+  Verification enabled     : Yes
+  Verification state       : Initial
+  Verification interval    : 10 ms
+  Min. non-final fragment  : 64 bytes
+  Frame assembly errors    : 0
+  Frame SMD errors         : 0
+  Frames reassembled       : 0
+  Fragments received       : 0
+  Fragments transmitted    : 0
+  Hold events              : 0
+
+--- Frame Preemption Status ---
+  Port                     : 4
+  Supported                : No
+  Transmit enabled         : No
+  Transmit state           : Inactive
+  Verification enabled     : Yes
+  Verification state       : Initial
+  Verification interval    : 10 ms
+  Min. non-final fragment  : 64 bytes
+  Frame assembly errors    : 0
+  Frame SMD errors         : 0
+  Frames reassembled       : 0
+  Fragments received       : 0
+  Fragments transmitted    : 0
+  Hold events              : 0
+
+--- Frame Preemption Status ---
+  Port                     : 5
+  Supported                : No
+  Transmit enabled         : No
+  Transmit state           : Inactive
+  Verification enabled     : Yes
+  Verification state       : Initial
+  Verification interval    : 10 ms
+  Min. non-final fragment  : 64 bytes
+  Frame assembly errors    : 0
+  Frame SMD errors         : 0
+  Frames reassembled       : 0
+  Fragments received       : 0
+  Fragments transmitted    : 0
+  Hold events              : 0
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 18
+
+--- DISABLE PREEMPTION ---
+Enter MAC port (1-6): 2
+SUCCESS: Preemption disabled on MAC port 2
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 16
+
+--- PREEMPTION STATUS ---
+
+--- Frame Preemption Status ---
+  Port                     : 0
+  Supported                : No
+  Transmit enabled         : No
+  Transmit state           : Inactive
+  Verification enabled     : Yes
+  Verification state       : Initial
+  Verification interval    : 10 ms
+  Min. non-final fragment  : 64 bytes
+  Frame assembly errors    : 0
+  Frame SMD errors         : 0
+  Frames reassembled       : 0
+  Fragments received       : 0
+  Fragments transmitted    : 0
+  Hold events              : 0
+
+--- Frame Preemption Status ---
+  Port                     : 1
+  Supported                : No
+  Transmit enabled         : No
+  Transmit state           : Inactive
+  Verification enabled     : Yes
+  Verification state       : Initial
+  Verification interval    : 10 ms
+  Min. non-final fragment  : 64 bytes
+  Frame assembly errors    : 0
+  Frame SMD errors         : 0
+  Frames reassembled       : 0
+  Fragments received       : 0
+  Fragments transmitted    : 0
+  Hold events              : 0
+
+--- Frame Preemption Status ---
+  Port                     : 2
+  Supported                : No
+  Transmit enabled         : No
+  Transmit state           : Inactive
+  Verification enabled     : Yes
+  Verification state       : Initial
+  Verification interval    : 10 ms
+  Min. non-final fragment  : 64 bytes
+  Frame assembly errors    : 0
+  Frame SMD errors         : 0
+  Frames reassembled       : 0
+  Fragments received       : 0
+  Fragments transmitted    : 0
+  Hold events              : 0
+
+--- Frame Preemption Status ---
+  Port                     : 3
+  Supported                : No
+  Transmit enabled         : No
+  Transmit state           : Inactive
+  Verification enabled     : Yes
+  Verification state       : Initial
+  Verification interval    : 10 ms
+  Min. non-final fragment  : 64 bytes
+  Frame assembly errors    : 0
+  Frame SMD errors         : 0
+  Frames reassembled       : 0
+  Fragments received       : 0
+  Fragments transmitted    : 0
+  Hold events              : 0
+
+--- Frame Preemption Status ---
+  Port                     : 4
+  Supported                : No
+  Transmit enabled         : No
+  Transmit state           : Inactive
+  Verification enabled     : Yes
+  Verification state       : Initial
+  Verification interval    : 10 ms
+  Min. non-final fragment  : 64 bytes
+  Frame assembly errors    : 0
+  Frame SMD errors         : 0
+  Frames reassembled       : 0
+  Fragments received       : 0
+  Fragments transmitted    : 0
+  Hold events              : 0
+
+--- Frame Preemption Status ---
+  Port                     : 5
+  Supported                : No
+  Transmit enabled         : No
+  Transmit state           : Inactive
+  Verification enabled     : Yes
+  Verification state       : Initial
+  Verification interval    : 10 ms
+  Min. non-final fragment  : 64 bytes
+  Frame assembly errors    : 0
+  Frame SMD errors         : 0
+  Frames reassembled       : 0
+  Fragments received       : 0
+  Fragments transmitted    : 0
+  Hold events              : 0
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 19
+
+--- TAS STATUS ---
+
+--- Scheduled Traffic Gate Status ---
+  Port                     : 0
+  Configuration pending    : No
+  Operational gate states  : 0x00
+  Operational cycle time   : 0/0 s
+  Operational base time    : 0 s + 0 ns
+  Current time             : 628 s + 340214664 ns
+
+--- Scheduled Traffic Gate Status ---
+  Port                     : 1
+  Configuration pending    : No
+  Operational gate states  : 0x00
+  Operational cycle time   : 0/0 s
+  Operational base time    : 0 s + 0 ns
+  Current time             : 628 s + 342389016 ns
+
+--- Scheduled Traffic Gate Status ---
+  Port                     : 2
+  Configuration pending    : No
+  Operational gate states  : 0x00
+  Operational cycle time   : 0/0 s
+  Operational base time    : 0 s + 0 ns
+  Current time             : 628 s + 358313448 ns
+
+--- Scheduled Traffic Gate Status ---
+  Port                     : 3
+  Configuration pending    : No
+  Operational gate states  : 0x00
+  Operational cycle time   : 0/0 s
+  Operational base time    : 0 s + 0 ns
+  Current time             : 628 s + 374293016 ns
+
+--- Scheduled Traffic Gate Status ---
+  Port                     : 4
+  Configuration pending    : No
+  Operational gate states  : 0x00
+  Operational cycle time   : 0/0 s
+  Operational base time    : 0 s + 0 ns
+  Current time             : 628 s + 390382504 ns
+
+--- Scheduled Traffic Gate Status ---
+  Port                     : 5
+  Configuration pending    : No
+  Operational gate states  : 0x00
+  Operational cycle time   : 0/0 s
+  Operational base time    : 0 s + 0 ns
+  Current time             : 628 s + 406331752 ns
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 20
+
+--- GATE TIME (Qbv) ---
+Enter TAS port (0-5): 0
+
+--- Switch Qbv Time ---
+  Port                     : 0
+  Current time             : 661 s + 20634168 ns
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 21
+
+--- TAS SETUP ---
+SUCCESS: TAS gate params set (Port 0)
+SUCCESS: TAS gate params set (Port 1)
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 19
+
+--- TAS STATUS ---
+
+--- Scheduled Traffic Gate Status ---
+  Port                     : 0
+  Configuration pending    : No
+  Operational gate states  : 0xFF
+  Operational cycle time   : 1/2000 s
+  Operational base time    : 0 s + 0 ns
+  Current time             : 678 s + 28804960 ns
+
+--- Scheduled Traffic Gate Status ---
+  Port                     : 1
+  Configuration pending    : No
+  Operational gate states  : 0xFF
+  Operational cycle time   : 1/2000 s
+  Operational base time    : 0 s + 0 ns
+  Current time             : 678 s + 30922232 ns
+
+--- Scheduled Traffic Gate Status ---
+  Port                     : 2
+  Configuration pending    : No
+  Operational gate states  : 0x00
+  Operational cycle time   : 0/0 s
+  Operational base time    : 0 s + 0 ns
+  Current time             : 678 s + 46848992 ns
+
+--- Scheduled Traffic Gate Status ---
+  Port                     : 3
+  Configuration pending    : No
+  Operational gate states  : 0x00
+  Operational cycle time   : 0/0 s
+  Operational base time    : 0 s + 0 ns
+  Current time             : 678 s + 62880536 ns
+
+--- Scheduled Traffic Gate Status ---
+  Port                     : 4
+  Configuration pending    : No
+  Operational gate states  : 0x00
+  Operational cycle time   : 0/0 s
+  Operational base time    : 0 s + 0 ns
+  Current time             : 678 s + 78844504 ns
+
+--- Scheduled Traffic Gate Status ---
+  Port                     : 5
+  Configuration pending    : No
+  Operational gate states  : 0x00
+  Operational cycle time   : 0/0 s
+  Operational base time    : 0 s + 0 ns
+  Current time             : 678 s + 94797496 ns
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 22
+
+--- DISABLE SCHEDULED TRAFFIC (TAS) ---
+Enter TAS port (0-5): 0
+SUCCESS: Scheduled traffic disabled on TAS port 0
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 22
+
+--- DISABLE SCHEDULED TRAFFIC (TAS) ---
+Enter TAS port (0-5): 1
+SUCCESS: Scheduled traffic disabled on TAS port 1
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 24
+Firmware array upload failed.
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 24
+Firmware array upload failed.
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 23
+Enter firmware file path: ^\
+
+Switch reset succeeded
+[ 3227.713240] am65-cpsw-nuss 8000000.ethernet eth0: left promiscuous mode
+[ 3227.721814] audit: type=1700 audit(1748726765.840:31): dev=eth0 prom=0 old_prom=256 auid=4294967295 uid=0 gid=0 ses=4294967295
+[ 3227.757657] audit: type=1300 audit(1748726765.840:31): arch=c00000b7 syscall=57 success=yes exit=0 a0=4 a1=0 a2=ffff91bbf828 a3=3a5b1010 items=0 ppid=1001 pid=5893 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsnapp" exe="/root/NEW/dptsnapp" subj=kernel key=(null)
+[ 3227.786270] audit: type=1327 audit(1748726765.840:31): proctitle="./dptsnapp"
+root@am62pxx-evm:~/NEW# 
+root@am62pxx-evm:~/NEW# ifconfig
+eth0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+        inet6 fe80::625:e8ff:febe:a59d  prefixlen 64  scopeid 0x20<link>
+        ether 04:25:e8:be:a5:9d  txqueuelen 1000  (Ethernet)
+        RX packets 45842  bytes 9873030 (9.4 MiB)
+        RX errors 0  dropped 392  overruns 0  frame 0
+        TX packets 530  bytes 77707 (75.8 KiB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+eth1: flags=4099<UP,BROADCAST,MULTICAST>  mtu 1500
+        ether 62:6e:02:e6:00:a6  txqueuelen 1000  (Ethernet)
+        RX packets 0  bytes 0 (0.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 0  bytes 0 (0.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
+        inet 127.0.0.1  netmask 255.0.0.0
+        inet6 ::1  prefixlen 128  scopeid 0x10<host>
+        loop  txqueuelen 1000  (Local Loopback)
+        RX packets 13  bytes 1783 (1.7 KiB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 13  bytes 1783 (1.7 KiB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+root@am62pxx-evm:~/NEW# ifconfig eth0 10.5.51.23
+root@am62pxx-evm:~/NEW# ifconfig eth0 10.5.51.23/16 up
+root@am62pxx-evm:~/NEW# ifconfig eth0 10.5.51.23/16 up[K[K./dptsnapp 
+[ 3269.682791] am65-cpsw-nuss 8000000.ethernet eth0: entered promiscuous mode
+[ 3269.689794] audit: type=1700 audit(1748726807.812:32): dev=eth0 prom=256 old_prom=0 auid=4294967295 uid=0 gid=0 ses=4294967295
+[ 3269.701237] audit: type=1300 audit(1748726807.812:32): arch=c00000b7 syscall=208 success=yes exit=0 a0=4 a1=107 a2=1 a3=ffffdd282ee0 items=0 ppid=1001 pid=7590 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsnapp" exe="/root/NEW/dptsnapp" subj=kernel key=(null)
+[ 3269.729457] audit: type=1327 audit(1748726807.812:32): proctitle="./dptsnapp"
+TSN initialization succeeded
+Press Ctrl+C to exit or Ctrl+\ to reset and exit.
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 24
+Firmware array upload failed.
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: ses-aqa  pp_v6
+Invalid option. Please select 0-24.
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 24
+Firmware array upload failed.
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 24
+Firmware array upload failed.
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 23
+Enter firmware file path: ses-app_v6.bin
+Firmware upload failed.
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: ^[[A^C[ 3412.073139] am65-cpsw-nuss 8000000.ethernet eth0: left promiscuous mode
+[ 3412.079859] audit: type=1700 audit(1748726950.200:33): dev=eth0 prom=0 old_prom=256 auid=4294967295 uid=0 gid=0 ses=4294967295
+[ 3412.129662] audit: type=1300 audit(1748726950.200:33): arch=c00000b7 syscall=57 success=yes exit=0 a0=4 a1=0 a2=ffffb6848828 a3=1dcbf010 items=0 ppid=1001 pid=7590 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsnapp" exe="/root/NEW/dptsnapp" subj=kernel key=(null)
+[ 3412.158270] audit: type=1327 audit(1748726950.200:33): proctitle="./dptsnapp"
+root@am62pxx-evm:~/NEW# ./dptsnapp ifconfig eth0 10.5.51.23/16 up[K[K./dptsnapp 
+[ 3415.274853] am65-cpsw-nuss 8000000.ethernet eth0: entered promiscuous mode
+[ 3415.281983] audit: type=1700 audit(1748726953.404:34): dev=eth0 prom=256 old_prom=0 auid=4294967295 uid=0 gid=0 ses=4294967295
+[ 3415.293424] audit: type=1300 audit(1748726953.404:34): arch=c00000b7 syscall=208 success=yes exit=0 a0=4 a1=107 a2=1 a3=ffffcd353570 items=0 ppid=1001 pid=7889 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS2 ses=4294967295 comm="dptsnapp" exe="/root/NEW/dptsnapp" subj=kernel key=(null)
+[ 3415.321665] audit: type=1327 audit(1748726953.404:34): proctitle="./dptsnapp"
+TSN initialization succeeded
+Press Ctrl+C to exit or Ctrl+\ to reset and exit.
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 13
+No active FRER recovery streams. Run option 14 first.
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 14
+
+--- FRER SETUP ---
+SUCCESS: FRER configured
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: 1 23
+Enter firmware file path: ./ses-appv4 5 6.bin
+Firmware upload failed.
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: ^[[A    23
+Enter firmware file path: ses \   ./ses-app_v6.bo in
+Firmware upload failed.
+
+====================================
+        DP TSN API TEST MENU        
+====================================
+ SWITCH AND PORTS
+ [ 1] Switch Status
+ [ 2] Port Status
+ [ 3] Port Link State
+
+ VLAN
+ [ 4] VLAN Status
+ [ 5] VLAN Setup
+ [ 6] VLAN Reset
+
+ PTP AND PPS
+ [ 7] PTP Status
+ [ 8] Switch Time
+ [ 9] PTP Setup
+ [10] PPS Setup
+ [11] PTP Diagnostic Pulse
+ [12] PTP DeInit
+
+ FRER
+ [13] FRER Status/Test
+ [14] FRER Setup
+ [15] FRER DeInit
+
+ FRAME PREEMPTION
+ [16] Preemption Status
+ [17] Preemption Setup
+ [18] Disable Preemption
+
+ SCHEDULED TRAFFIC (TAS / Qbv)
+ [19] TAS Status
+ [20] Gate Time
+ [21] TAS Setup
+ [22] Disable Scheduled Traffic
+
+ FIRMWARE
+ [23] Firmware Upload from BIN
+ [24] Firmware Upload from Array
+
+ [ 0] Exit
+====================================
+ Select Option: ^\
+
+Switch reset succeeded
+
+root@am62pxx-evm:~/NEW# 
+root@am62pxx-evm:~/NEW# ls
+config.json  dptsnapp  libtsn.so  message_log  ses-app_v5.bin  ses-app_v6.bin
+root@am62pxx-evm:~/NEW# 

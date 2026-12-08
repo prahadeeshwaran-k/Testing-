@@ -1,0 +1,47 @@
+S.No.,API Name,Functional Module,Header Location,Implementation Location,Implementation Status,Documentation Section,Example Available
+1,DP_TSN_Init,Lifecycle,Library/DP_TSN_inc/DP_TSN_lib.h:734,Library/DP_TSN_src/DP_TSN_lib.c:222,Implemented,7.1,Yes
+2,DP_TSN_DeInit,Lifecycle,Library/DP_TSN_inc/DP_TSN_lib.h:735,Library/DP_TSN_src/DP_TSN_lib.c:337,Implemented,7.2,Yes
+3,DP_TSN_Reset,Lifecycle,Library/DP_TSN_inc/DP_TSN_lib.h:736,Library/DP_TSN_src/DP_TSN_lib.c:381,Implemented,7.3,Yes
+4,DP_TSN_GetLinkState,Port diagnostics,Library/DP_TSN_inc/DP_TSN_lib.h:739,Library/DP_TSN_src/DP_TSN_lib.c:432,Implemented,7.4,Yes
+5,DP_TSN_GetFirmwareVersion,Port diagnostics,Library/DP_TSN_inc/DP_TSN_lib.h:740,Library/DP_TSN_src/DP_TSN_lib.c:399,Implemented,7.5,Yes
+6,DP_TSN_GetPortStatus,Port diagnostics,Library/DP_TSN_inc/DP_TSN_lib.h:742,Library/DP_TSN_src/DP_TSN_lib.c:453,Implemented,7.6,Yes
+7,DP_TSN_PTP_Init,PTP,Library/DP_TSN_inc/DP_TSN_lib.h:749,Library/DP_TSN_src/DP_TSN_lib.c:488,Implemented,7.7,Yes
+8,DP_TSN_PTP_DeInit,PTP,Library/DP_TSN_inc/DP_TSN_lib.h:751,Library/DP_TSN_src/DP_TSN_lib.c:605,Implemented,7.8,Yes
+9,DP_TSN_PTP_GetInstanceCount,PTP,Library/DP_TSN_inc/DP_TSN_lib.h:753,Library/DP_TSN_src/DP_TSN_lib.c:622,Implemented,7.9,Yes
+10,DP_TSN_PTP_Status,PTP,Library/DP_TSN_inc/DP_TSN_lib.h:755,Library/DP_TSN_src/DP_TSN_lib.c:643,Implemented,7.10,Yes
+11,DP_TSN_PTP_GetSwitchTime,PTP,Library/DP_TSN_inc/DP_TSN_lib.h:758,Library/DP_TSN_src/DP_TSN_lib.c:713,Implemented,7.11,Yes
+12,DP_TSN_PTP_DiagnosticPulse_Enable,PTP,Library/DP_TSN_inc/DP_TSN_lib.h:759,Library/DP_TSN_src/DP_TSN_lib.c:754,Implemented,7.12,Yes
+13,DP_TSN_PTP_DiagnosticPulse_Disable,PTP,Library/DP_TSN_inc/DP_TSN_lib.h:760,Library/DP_TSN_src/DP_TSN_lib.c:771,Implemented,7.13,Yes
+14,DP_TSN_PPS_InputCapture_Init,PPS / GPIO,Library/DP_TSN_inc/DP_TSN_lib.h:762,Library/DP_TSN_src/DP_TSN_lib.c:788,Implemented,7.14,Yes
+15,DP_TSN_PPS_Timer_Event_Register,PPS / GPIO,Library/DP_TSN_inc/DP_TSN_lib.h:763,Library/DP_TSN_src/DP_TSN_lib.c:825,Implemented,7.15,Yes
+16,DP_TSN_SetGpioDirection,PPS / GPIO,Library/DP_TSN_inc/DP_TSN_lib.h:765,Library/DP_TSN_src/DP_TSN_lib.c:846,Implemented,7.16,Yes
+17,DP_TSN_SetGpioOut,PPS / GPIO,Library/DP_TSN_inc/DP_TSN_lib.h:766,Library/DP_TSN_src/DP_TSN_lib.c:877,Implemented,7.17,Yes
+18,DP_TSN_SetVlanMode,VLAN,Library/DP_TSN_inc/DP_TSN_lib.h:768,Library/DP_TSN_src/DP_TSN_lib.c:920,Implemented,7.18,Yes
+19,DP_TSN_GetVlanStatus,VLAN,Library/DP_TSN_inc/DP_TSN_lib.h:770,Library/DP_TSN_src/DP_TSN_lib.c:963,Implemented,7.19,Yes
+20,DP_TSN_ResetVlanPort,VLAN,Library/DP_TSN_inc/DP_TSN_lib.h:771,Library/DP_TSN_src/DP_TSN_lib.c:941,Implemented,7.20,Yes
+21,DP_TSN_SetVlanPortMode,VLAN,Library/DP_TSN_inc/DP_TSN_lib.h:772,Library/DP_TSN_src/DP_TSN_lib.c:996,Implemented,7.21,Yes
+22,DP_TSN_SetVlanPortModeAll,VLAN,Library/DP_TSN_inc/DP_TSN_lib.h:773,Library/DP_TSN_src/DP_TSN_lib.c:1021,Implemented,7.22,Yes
+23,DP_TSN_SetVlanPortType,VLAN,Library/DP_TSN_inc/DP_TSN_lib.h:774,Library/DP_TSN_src/DP_TSN_lib.c:1043,Implemented,7.23,Yes
+24,DP_TSN_ConfigureAccessPort,VLAN,Library/DP_TSN_inc/DP_TSN_lib.h:776,Library/DP_TSN_src/DP_TSN_lib.c:1070,Implemented,7.24,Yes
+25,DP_TSN_ConfigureTrunkPort,VLAN,Library/DP_TSN_inc/DP_TSN_lib.h:777,Library/DP_TSN_src/DP_TSN_lib.c:1088,Implemented,7.25,Yes
+26,DP_TSN_GetVlanForwardingList,VLAN,Library/DP_TSN_inc/DP_TSN_lib.h:779,Library/DP_TSN_src/DP_TSN_lib.c:1106,Implemented,7.26,Yes
+27,DP_TSN_FRER_Init,FRER,Library/DP_TSN_inc/DP_TSN_lib.h:785,Library/DP_TSN_src/DP_TSN_lib.c:1328,Implemented,7.27,Yes
+28,DP_TSN_FRER_Remove,FRER,Library/DP_TSN_inc/DP_TSN_lib.h:791,Library/DP_TSN_src/DP_TSN_lib.c:1374,Implemented,7.28,Yes
+29,DP_TSN_FRER_Status,FRER,Library/DP_TSN_inc/DP_TSN_lib.h:793,Library/DP_TSN_src/DP_TSN_lib.c:1437,Implemented,7.29,Yes
+30,DP_TSN_FRER_UnicastMulticast,FRER,Library/DP_TSN_inc/DP_TSN_lib.h:794,Library/DP_TSN_src/DP_TSN_lib.c:1521,Implemented,7.30,Yes
+31,DP_TSN_Set_Preemption,Preemption,Library/DP_TSN_inc/DP_TSN_lib.h:797,Library/DP_TSN_src/DP_TSN_lib.c:1627,Implemented,7.31,Yes
+32,DP_TSN_Disable_Preemption,Preemption,Library/DP_TSN_inc/DP_TSN_lib.h:798,Library/DP_TSN_src/DP_TSN_lib.c:1672,Implemented,7.32,Yes
+33,DP_TSN_Get_PreemptionStatus,Preemption,Library/DP_TSN_inc/DP_TSN_lib.h:799,Library/DP_TSN_src/DP_TSN_lib.c:1700,Implemented,7.33,Yes
+34,DP_TSN_PSFP_AllocateStreamFilter,PSFP,Library/DP_TSN_inc/DP_TSN_lib.h:802,Library/DP_TSN_src/DP_TSN_lib.c:1749,Implemented,7.34,Yes
+35,DP_TSN_PSFP_SetStreamFilter,PSFP,Library/DP_TSN_inc/DP_TSN_lib.h:803,Library/DP_TSN_src/DP_TSN_lib.c:1786,Implemented,7.35,Yes
+36,DP_TSN_PSFP_DisableStreamFilter,PSFP,Library/DP_TSN_inc/DP_TSN_lib.h:805,Library/DP_TSN_src/DP_TSN_lib.c:1828,Implemented,7.36,Yes
+37,DP_TSN_PSFP_GetStreamFilterStatus,PSFP,Library/DP_TSN_inc/DP_TSN_lib.h:806,Library/DP_TSN_src/DP_TSN_lib.c:1852,Implemented,7.37,Yes
+38,DP_TSN_AddStream,Stream lookup,Library/DP_TSN_inc/DP_TSN_lib.h:807,Library/DP_TSN_src/DP_TSN_lib.c:1906,Implemented,7.38,Yes
+39,DP_TSN_GetStreamStatus,Stream lookup,Library/DP_TSN_inc/DP_TSN_lib.h:808,Library/DP_TSN_src/DP_TSN_lib.c:1954,Implemented,7.39,Yes
+40,DP_TSN_Set_ScheduledTrafficGateParams,TAS,Library/DP_TSN_inc/DP_TSN_lib.h:810,Library/DP_TSN_src/DP_TSN_lib.c:2028,Implemented,7.40,Yes
+41,DP_TSN_Disable_ScheduledTraffic,TAS,Library/DP_TSN_inc/DP_TSN_lib.h:812,Library/DP_TSN_src/DP_TSN_lib.c:2109,Implemented,7.41,Yes
+42,DP_TSN_Get_ScheduledTrafficGateOperational,TAS,Library/DP_TSN_inc/DP_TSN_lib.h:813,Library/DP_TSN_src/DP_TSN_lib.c:2141,Implemented,7.42,Yes
+43,DP_TSN_GetGateTime,TAS,Library/DP_TSN_inc/DP_TSN_lib.h:815,Library/DP_TSN_src/DP_TSN_lib.c:2184,Implemented,7.43,Yes
+44,DP_TSN_Get_ScheduledTrafficGateStats,TAS,Library/DP_TSN_inc/DP_TSN_lib.h:816,Library/DP_TSN_src/DP_TSN_lib.c:2214,Implemented,7.44,Yes
+45,DP_TSN_UploadFirmwareFromBin,Firmware,Library/DP_TSN_inc/DP_TSN_lib.h:820,Library/DP_TSN_src/DP_TSN_lib.c:2570,Implemented,7.45,Yes
+46,DP_TSN_ImageLoaderSingleblock_Array,Firmware,Library/DP_TSN_inc/DP_TSN_lib.h:821,Library/DP_TSN_src/DP_TSN_lib.c:2636,Implemented,7.46,Yes
