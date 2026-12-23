@@ -1,0 +1,184 @@
+-> cd "/host.host/Users/ITT109/Documents/CC_TSN/"
+value = 0 = 0x0
+-> ld<tsnv5.out
+value = -140737346156800 = 0xffff80000879c700
+-> vxbDrvAdd(&vxbTsnDrv)
+value = 0 = 0x0
+-> main
+
+ADIN6310 menu
+1. Firmware status
+2. Port status
+3. Reset switch
+4. PTP setup
+5. PTP status
+6. FRER setup
+7. FRER status
+0. Exit
+Select an option 1
+
+Firmware details
+App info version  1
+Build number      329
+Name              TSN Agent SES Application
+Part number       SC0000519
+Version           005
+
+ADIN6310 menu
+1. Firmware status
+2. Port status
+3. Reset switch
+4. PTP setup
+5. PTP status
+6. FRER setup
+7. FRER status
+0. Exit
+Select an option 2
+
+--- Port Statistics ---
+Port | RxBytes    | TxBytes    | RxUni      | TxUni      | RxBcast    | TxBcast    | RxMulti    | TxMulti    | RxErr       | TxErr
+-----+------------+------------+------------+------------+------------+------------+------------+------------+-------------+------------
+0    | 0          | 0          | 0          | 0          | 0          | 0          | 0          | 0          | 0           | 0
+1    | 0          | 0          | 0          | 0          | 0          | 0          | 0          | 0          | 0           | 0
+2    | 0          | 0          | 0          | 0          | 0          | 0          | 0          | 0          | 0           | 0
+3    | 0          | 0          | 0          | 0          | 0          | 0          | 0          | 0          | 0           | 0
+4    | 0          | 0          | 0          | 0          | 0          | 0          | 0          | 0          | 0           | 0
+5    | 0          | 0          | 0          | 0          | 0          | 0          | 0          | 0          | 0           | 0
+
+ADIN6310 menu
+1. Firmware status
+2. Port status
+3. Reset switch
+4. PTP setup
+5. PTP status
+6. FRER setup
+7. FRER status
+0. Exit
+Select an option 3
+
+         Retry count : 5CCSystemReset failed (-604)
+CCAddDevice failed (-501)
+value = -501 = 0xfffffffffffffe0b
+->
+->
+-> 4??????????????????
+C interp: token ' not recognized.
+-> main
+
+ADIN6310 menu
+1. Firmware status
+2. Port status
+3. Reset switch
+4. PTP setup
+5. PTP status
+6. FRER setup
+7. FRER status
+0. Exit
+Select an option 1
+
+Firmware details
+App info version  1
+Build number      329
+Name              TSN Agent SES Application
+Part number       SC0000519
+Version           005
+
+ADIN6310 menu
+1. Firmware status
+2. Port status
+3. Reset switch
+4. PTP setup
+5. PTP status
+6. FRER setup
+7. FRER status
+0. Exit
+Select an option 4
+Successfully configured PTP Instance type: 4
+
+ADIN6310 menu
+1. Firmware status
+2. Port status
+3. Reset switch
+4. PTP setup
+5. PTP status
+6. FRER setup
+7. FRER status
+0. Exit
+Select an option 5
+PTP instances 1
+
+PTP instance 0, domain 0, enabled
+Clock offset +0.000 ns
+Grandmaster ID 7A:C6:BB:11:11:11:00:00
+PTP port | State             | AS capable | Locked | Mean link delay (ns)
+1        | Disabled          | No         | No     | 0
+2        | Disabled          | No         | No     | 0
+
+ADIN6310 menu
+1. Firmware status
+2. Port status
+3. Reset switch
+4. PTP setup
+5. PTP status
+6. FRER setup
+7. FRER status
+0. Exit
+Select an option 6
+
+Configuring FRER streams...
+CCMstpStart failed (-5)
+
+        TSN write failed
+
+instruction access
+trcStack aborted: error in top frame
+Exception next instruction address: 0x0000000000000000
+Machine Status Register: 0x000000008002bb30
+Condition Register: 0x0000000000000000
+Exception Syndrome Register: 0x0000000000800000
+
+Shell task 'tShell0' restarted...
+
+-> n???
+C interp: token ' not recognized.
+-> main
+
+ADIN6310 menu
+1. Firmware status
+2. Port status
+3. Reset switch
+4. PTP setup
+5. PTP status
+6. FRER setup
+7. FRER status
+0. Exit
+Select an option 7
+
+ADIN6310 menu
+1. Firmware status
+2. Port status
+3. Reset switch
+4. PTP setup
+5. PTP status
+6. FRER setup
+7. FRER status
+0. Exit
+Select an option 7
+
+ADIN6310 menu
+1. Firmware status
+2. Port status
+3. Reset switch
+4. PTP setup
+5. PTP status
+6. FRER setup
+7. FRER status
+0. Exit
+Select an option 3
+
+         Retry count : 5CCSystemReset failed (-604)
+CCAddDevice failed (-501)
+value = -501 = 0xfffffffffffffe0b
+-> 0
+value = 0 = 0x0
+->
